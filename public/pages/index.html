@@ -16,15 +16,22 @@
   <header class="site-header">
     <div class="container">
       <a href="/" class="logo">
-        <span class="logo-icon">📚</span>
+        <span class="logo-icon" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+          </svg>
+        </span>
         <span class="logo-text">Simulado Provas</span>
       </a>
       <nav class="site-nav">
-        <a href="/" class="nav-link active">Início</a>
+        <a href="#subject-section" class="nav-link active">Matérias</a>
         <a href="#como-funciona" class="nav-link">Como funciona</a>
         <a href="/sobre" class="nav-link">Sobre</a>
       </nav>
-      <button class="theme-toggle" aria-label="Modo escuro">🌙</button>
+      <div class="header-actions">
+        <span class="header-pill" id="header-stats">— questões</span>
+        <button class="theme-toggle" aria-label="Modo escuro"></button>
+      </div>
     </div>
   </header>
 
@@ -38,53 +45,104 @@
 
   <main>
 
-    <!-- Hero -->
+    <!-- Hero compacto + Monte seu Simulado -->
     <section class="hero">
-      <div class="container">
-        <div class="hero-badge">Gratuito · Sem cadastro · Qualquer matéria</div>
-        <h1 class="hero-title">Questões para<br>Qualquer Prova</h1>
-        <p class="hero-subtitle">
-          Faculdade, concurso, prova técnica ou vestibular.<br>
-          Estude no seu ritmo — com questões comentadas e gabarito na hora.
-        </p>
-        <div class="hero-actions">
-          <button id="btn-simulado-completo" class="btn btn-primary btn-large">
-            🏆 Testar Meu Nível
-          </button>
-          <button id="btn-praticar" class="btn btn-secondary btn-large">
-            📖 Praticar por Matéria
-          </button>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            Gratuito · Sem cadastro · Gabarito comentado
+          </div>
+          <h1 class="hero-title">Pratique por curso, matéria ou monte seu próprio simulado.</h1>
+          <p class="hero-subtitle">
+            Questões organizadas por trilha de estudo (faculdade, técnico e concursos), com gabarito na hora ou prova cronometrada.
+          </p>
+          <div class="hero-mini-stats">
+            <div class="mini-stat">
+              <strong id="stat-questions">—</strong>
+              <span>questões</span>
+            </div>
+            <div class="mini-stat">
+              <strong id="stat-subjects">—</strong>
+              <span>matérias</span>
+            </div>
+            <div class="mini-stat">
+              <strong id="stat-done">0</strong>
+              <span>simulados feitos</span>
+            </div>
+          </div>
         </div>
+
+        <aside class="builder-card" aria-label="Monte seu Simulado">
+          <div class="builder-header">
+            <span class="builder-kicker">Monte seu Simulado</span>
+            <span class="builder-pill" id="builder-count">Trilha inteira</span>
+          </div>
+
+          <div class="builder-controls">
+            <label class="builder-field">
+              <span>Quantidade</span>
+              <select id="builder-qty" class="builder-select">
+                <option value="10">10 questões</option>
+                <option value="20" selected>20 questões</option>
+                <option value="30">30 questões</option>
+              </select>
+            </label>
+            <label class="builder-field">
+              <span>Modo</span>
+              <select id="builder-mode" class="builder-select">
+                <option value="instant">Treino (gabarito na hora)</option>
+                <option value="timed">Prova (cronômetro)</option>
+              </select>
+            </label>
+          </div>
+
+          <p class="builder-hint" id="builder-hint">
+            Clique em uma matéria abaixo para iniciar direto, ou marque várias com <strong>+ Incluir</strong>.
+          </p>
+
+          <button id="btn-start-custom" class="btn btn-primary builder-submit">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="5 3 19 12 5 21 5 3"/>
+            </svg>
+            <span id="btn-start-label">Iniciar simulado</span>
+          </button>
+        </aside>
       </div>
     </section>
 
-    <!-- Stats -->
-    <section class="stats-bar">
+    <!-- Catálogo sempre visível -->
+    <section id="subject-section" class="subject-section">
       <div class="container">
-        <div class="stats-grid">
-          <div class="stat-item">
-            <span class="stat-number" id="stat-questions">—</span>
-            <span class="stat-label">questões disponíveis</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number" id="stat-subjects">—</span>
-            <span class="stat-label">matérias</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number" id="stat-done">0</span>
-            <span class="stat-label">simulados realizados</span>
+        <div class="catalog-toolbar">
+          <div class="track-tabs" id="track-tabs" role="tablist" aria-label="Filtrar por trilha"></div>
+
+          <div class="catalog-search-row">
+            <div class="search-box">
+              <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+              </svg>
+              <input id="search-input" type="search" class="search-input" placeholder="Buscar matéria..." aria-label="Buscar matéria">
+            </div>
+
+            <select id="diff-select" class="toolbar-select" aria-label="Filtrar por dificuldade">
+              <option value="">Todas dificuldades</option>
+              <option value="easy">Fácil</option>
+              <option value="medium">Médio</option>
+              <option value="hard">Difícil</option>
+            </select>
+
+            <button id="btn-more-filters" class="btn-filter-toggle" type="button" aria-expanded="false">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
+              </svg>
+              Filtros
+            </button>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Seção de prática (oculta até clicar "Praticar") -->
-    <section id="subject-section" class="subject-section hidden">
-      <div class="container">
-        <h2 class="section-title">Escolha a matéria</h2>
-
-        <!-- Filtros — populado dinamicamente por home.js -->
-        <div class="filter-bar" id="filter-bar"></div>
+        <!-- Filtros avançados (Disciplina, Prova, Banca) — recolhíveis -->
+        <div class="filter-bar hidden" id="filter-bar"></div>
 
         <div class="subject-grid" id="subject-grid">
           <!-- Populado por home.js -->
@@ -99,18 +157,18 @@
         <div class="steps-grid">
           <div class="step-card reveal" style="--reveal-delay:0ms">
             <div class="step-icon">1</div>
-            <h3>Escolha o modo</h3>
-            <p>Simulado com cronômetro para testar seu nível, ou pratique uma matéria no seu ritmo — sem pressão de tempo.</p>
+            <h3>Escolha sua trilha</h3>
+            <p>Navegue por curso, concurso ou combine várias matérias no montador para criar um simulado sob medida.</p>
           </div>
           <div class="step-card reveal" style="--reveal-delay:100ms">
             <div class="step-icon">2</div>
-            <h3>Responda as questões</h3>
-            <p>Filtre por disciplina, prova ou dificuldade. As alternativas são embaralhadas a cada sessão para um treino real.</p>
+            <h3>Treino ou Prova</h3>
+            <p>Ative o gabarito na hora para aprender questão por questão, ou ligue o cronômetro para simular o dia da prova.</p>
           </div>
           <div class="step-card reveal" style="--reveal-delay:200ms">
             <div class="step-icon">3</div>
-            <h3>Analise seu desempenho</h3>
-            <p>Veja acertos por matéria e revise cada questão com gabarito comentado. Identifique onde precisa melhorar.</p>
+            <h3>Revise o que errou</h3>
+            <p>Analise seu desempenho por matéria, filtre apenas os erros e refaça somente as questões que precisa reforçar.</p>
           </div>
         </div>
       </div>
@@ -127,7 +185,10 @@
     <!-- Histórico -->
     <section id="historico" class="history-section">
       <div class="container">
-        <h2 class="section-title">Últimos resultados</h2>
+        <div class="history-header-row">
+          <h2 class="section-title">Últimos resultados</h2>
+          <p class="history-subtitle">Clique em um resultado salvo para reabrir a revisão</p>
+        </div>
         <div id="history-list" class="history-list">
           <p class="empty-state">Você ainda não realizou nenhum simulado. Comece agora!</p>
         </div>
@@ -138,7 +199,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p class="footer-brand">📚 Simulado Provas</p>
+      <p class="footer-brand">Simulado Provas</p>
       <p class="footer-text">Plataforma gratuita de estudos e simulados</p>
       <p class="footer-disclaimer">Conteúdo criado de forma colaborativa. O banco de questões cresce conforme a comunidade contribui.</p>
     </div>

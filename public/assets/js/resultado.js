@@ -1,35 +1,50 @@
 import { loadResult, saveConfig, saveToHistory } from './storage.js';
 import {
   groupBySubject, getPerformanceLabel,
-  SUBJECT_ICONS, SUBJECT_LABELS, getLetter, formatDate
+  getLetter, formatDate
 } from './quiz.js';
 import { initTheme } from './theme.js';
 
 const $ = id => document.getElementById(id);
+
+let reviewFilter = 'all';
+let currentDetails = [];
 
 function init() {
   initTheme();
   const result = loadResult();
   if (!result) { window.location.href = '/'; return; }
 
-  saveToHistory(result);
+  if (!result._fromHistory) {
+    saveToHistory(result);
+  }
+
+  currentDetails = result.score.details || [];
   render(result);
-  bindRetry(result.config);
+  bindRetry(result.config, currentDetails);
+}
+
+function formatDuration(sec) {
+  if (!sec || sec < 0) return '';
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${m}m ${String(s).padStart(2, '0')}s`;
 }
 
 function render(result) {
-  const { score } = result;
+  const { score, timeUsed } = result;
   const perf = getPerformanceLabel(score.percentage);
 
-  // Score circle animado
   animateScore(score.percentage, perf.color);
 
-  $('result-label').textContent  = perf.label;
-  $('score-detail').textContent  = `${score.correct} de ${score.total} questões corretas`;
-  $('result-date').textContent   = formatDate(result.date);
+  $('result-label').textContent = perf.label;
+  $('score-detail').textContent = `${score.correct} de ${score.total} questões corretas`;
+  const dur = formatDuration(timeUsed);
+  $('result-date').textContent = dur ? `${formatDate(result.date)} · Tempo: ${dur}` : formatDate(result.date);
 
-  renderBreakdown(score.details);
-  renderReview(score.details);
+  renderBreakdown(currentDetails);
+  renderReviewFilters(currentDetails);
+  renderReview(currentDetails);
 }
 
 function animateScore(targetPct, color) {
@@ -49,9 +64,7 @@ function animateScore(targetPct, color) {
   };
 
   requestAnimationFrame(step);
-
-  // Cor do círculo baseada na performance
-  circle.style.background = `conic-gradient(${color} var(--pct, 0%), var(--border) 0%)`;
+  circle.style.background = `conic-gradient(${color} var(--pct, 0%), var(--c-border) 0%)`;
 }
 
 function renderBreakdown(details) {
@@ -75,7 +88,6 @@ function renderBreakdown(details) {
     grid.appendChild(card);
   }
 
-  // Animar barras
   requestAnimationFrame(() => {
     document.querySelectorAll('.breakdown-bar').forEach(bar => {
       bar.style.width = bar.dataset.pct + '%';
@@ -83,14 +95,53 @@ function renderBreakdown(details) {
   });
 }
 
+function renderReviewFilters(details) {
+  const container = $('review-filters');
+  const wrongCount = details.filter(d => !d.isCorrect).length;
+  const correctCount = details.length - wrongCount;
+
+  const tabs = [
+    { id: 'all',     label: `Todas (${details.length})` },
+    { id: 'wrong',   label: `Apenas erradas (${wrongCount})` },
+    { id: 'correct', label: `Corretas (${correctCount})` }
+  ];
+
+  container.innerHTML = '';
+  tabs.forEach(tab => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'review-filter-btn' + (tab.id === reviewFilter ? ' active' : '');
+    btn.textContent = tab.label;
+    btn.addEventListener('click', () => {
+      reviewFilter = tab.id;
+      renderReviewFilters(details);
+      renderReview(details);
+    });
+    container.appendChild(btn);
+  });
+}
+
 function renderReview(details) {
   const list = $('review-list');
   list.innerHTML = '';
 
-  details.forEach((d, i) => {
+  const filtered = details
+    .map((d, idx) => ({ d, idx }))
+    .filter(({ d }) => {
+      if (reviewFilter === 'wrong') return !d.isCorrect;
+      if (reviewFilter === 'correct') return d.isCorrect;
+      return true;
+    });
+
+  if (!filtered.length) {
+    list.innerHTML = '<p class="empty-state">Nenhuma questão nesta categoria.</p>';
+    return;
+  }
+
+  filtered.forEach(({ d, idx }) => {
     const { question: q, userAnswer, isCorrect } = d;
     const item = document.createElement('div');
-    item.className = `review-item ${isCorrect ? 'correct-item' : 'wrong-item'}`;
+    item.className = `review-item ${isCorrect ? 'correct-item' : 'wrong-item'}${!isCorrect ? ' open' : ''}`;
 
     const preview = q.statement.length > 80 ? q.statement.slice(0, 80) + '…' : q.statement;
     const statusIcon = isCorrect ? '✓' : '✗';
@@ -111,17 +162,20 @@ function renderReview(details) {
     item.innerHTML = `
       <div class="review-header">
         <div class="review-status">${statusIcon}</div>
-        <div class="review-question-preview">${i + 1}. ${preview}</div>
+        <div class="review-question-preview">${idx + 1}. ${preview}</div>
         <div class="review-toggle">▼</div>
       </div>
       <div class="review-body">
-        <p class="review-statement">${q.statement}</p>
+        <p class="review-statement"></p>
         <div class="review-options">${optionsHtml}</div>
         <div class="review-explanation">
-          <strong>Comentário:</strong> ${q.explanation}
+          <strong>Comentário:</strong> <span class="review-exp-text"></span>
         </div>
       </div>
     `;
+
+    item.querySelector('.review-statement').textContent = q.statement;
+    item.querySelector('.review-exp-text').textContent = q.explanation || '';
 
     item.querySelector('.review-header').addEventListener('click', () => {
       item.classList.toggle('open');
@@ -131,11 +185,35 @@ function renderReview(details) {
   });
 }
 
-function bindRetry(config) {
+function bindRetry(config, details) {
   $('btn-retry').addEventListener('click', () => {
     saveConfig(config);
     window.location.href = '/simulado';
   });
+
+  const wrongQuestions = details
+    .filter(d => !d.isCorrect)
+    .map(d => {
+      const { displayOptions, correctDisplayIndex, ...raw } = d.question;
+      return raw;
+    });
+
+  const retryWrongBtn = $('btn-retry-wrong');
+  if (wrongQuestions.length > 0) {
+    retryWrongBtn.classList.remove('hidden');
+    retryWrongBtn.textContent = `Refazer só as ${wrongQuestions.length} errada${wrongQuestions.length > 1 ? 's' : ''}`;
+    retryWrongBtn.addEventListener('click', () => {
+      saveConfig({
+        ...config,
+        mode:           'practice',
+        instant:        true,
+        timed:          false,
+        duration:       0,
+        retryQuestions: wrongQuestions
+      });
+      window.location.href = '/simulado';
+    });
+  }
 }
 
 init();

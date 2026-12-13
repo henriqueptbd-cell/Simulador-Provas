@@ -1,4 +1,4 @@
-import { getQuestions, getRandomQuestions } from './api.js';
+import { getRandomQuestions } from './api.js';
 import { loadConfig, saveResult, addSeenQuestions } from './storage.js';
 import { Timer } from './timer.js';
 import {
@@ -13,13 +13,14 @@ const DIFFICULTY_CLASS  = { easy: 'badge-difficulty-easy', medium: 'badge-diffic
 const state = {
   questions:    [],
   answers:      {},
+  flagged:      new Set(),
+  instantMode:  false,
   currentIndex: 0,
   timer:        null,
   config:       null,
   startTime:    null
 };
 
-// DOM refs
 const $ = id => document.getElementById(id);
 
 async function init() {
@@ -27,6 +28,7 @@ async function init() {
   const config = loadConfig();
   if (!config) { window.location.href = '/'; return; }
   state.config = config;
+  state.instantMode = config.instant !== undefined ? Boolean(config.instant) : !config.timed;
 
   try {
     const questions = await fetchQuestions(config);
@@ -50,28 +52,33 @@ async function init() {
 }
 
 async function fetchQuestions(config) {
-  if (config.mode === 'full') {
-    const params = { subjects: config.subjects.join(','), perSubject: config.perSubject };
-    if (config.discipline) params.discipline = config.discipline;
-    if (config.exam)       params.exam       = config.exam;
-    const data = await getRandomQuestions(params);
-    return data.questions;
+  if (Array.isArray(config.retryQuestions) && config.retryQuestions.length > 0) {
+    return config.retryQuestions;
   }
 
-  // Modo prática: prioriza questões não vistas via exclude, máx. 20
-  const seen = config.seenQuestions || [];
-  const params = { subjects: config.subjects[0], perSubject: 20 };
-  if (seen.length)        params.exclude     = seen.join(',');
-  if (config.difficulty)  params.difficulty  = config.difficulty;
-  if (config.style)       params.style       = config.style;
-  if (config.discipline)  params.discipline  = config.discipline;
-  if (config.exam)        params.exam        = config.exam;
+  const subjectsList = Array.isArray(config.subjects) ? config.subjects : [];
+  const isSingleSubject = subjectsList.length === 1 && !config.timed;
+
+  const params = {
+    subjects:   subjectsList.join(','),
+    perSubject: config.perSubject || (isSingleSubject ? (config.total || 20) : 5)
+  };
+  if (config.total)       params.total      = config.total;
+  if (config.difficulty)  params.difficulty = config.difficulty;
+  if (config.style)       params.style      = config.style;
+  if (config.discipline)  params.discipline = config.discipline;
+  if (config.exam)        params.exam       = config.exam;
+
+  if (isSingleSubject && Array.isArray(config.seenQuestions) && config.seenQuestions.length) {
+    params.exclude = config.seenQuestions.join(',');
+  }
 
   const data = await getRandomQuestions(params);
 
-  const subject = config.subjects[0];
-  const ids = data.questions.map(q => q.id).filter(Boolean);
-  if (ids.length) addSeenQuestions(subject, ids);
+  if (subjectsList.length === 1) {
+    const ids = data.questions.map(q => q.id).filter(Boolean);
+    if (ids.length) addSeenQuestions(subjectsList[0], ids);
+  }
 
   return data.questions;
 }
@@ -115,8 +122,24 @@ function closePause() {
 function showExam() {
   $('loading').classList.add('hidden');
   $('question-area').classList.remove('hidden');
+
+  const instantToggle = $('instant-mode-toggle');
+  instantToggle.checked = state.instantMode;
+  instantToggle.addEventListener('change', () => {
+    state.instantMode = instantToggle.checked;
+    renderQuestion(state.currentIndex);
+  });
+
+  $('btn-flag-q').addEventListener('click', () => {
+    if (state.flagged.has(state.currentIndex)) state.flagged.delete(state.currentIndex);
+    else state.flagged.add(state.currentIndex);
+    updateFlagButton();
+    updateDots(state.currentIndex);
+  });
+
   buildDots();
   bindNavigation();
+  bindShortcuts();
   bindReportForm();
 }
 
@@ -125,12 +148,19 @@ function showError() {
   $('error-state').classList.remove('hidden');
 }
 
+function updateFlagButton() {
+  const isFlagged = state.flagged.has(state.currentIndex);
+  $('btn-flag-q').classList.toggle('active', isFlagged);
+  $('flag-label').textContent = isFlagged ? 'Marcada p/ revisão' : 'Revisar depois';
+}
+
 function renderQuestion(index) {
   state.currentIndex = index;
   const q = state.questions[index];
   const total = state.questions.length;
+  const chosen = state.answers[index];
+  const showInstant = state.instantMode && chosen !== undefined;
 
-  // Header
   $('progress-text').textContent = `Questão ${index + 1} de ${total}`;
   $('progress-bar').style.width = `${((index + 1) / total) * 100}%`;
 
@@ -143,12 +173,19 @@ function renderQuestion(index) {
 
   $('question-statement').textContent = q.statement;
 
-  // Options
   const list = $('options-list');
   list.innerHTML = '';
   q.displayOptions.forEach((text, i) => {
     const btn = document.createElement('button');
-    btn.className = 'option-btn' + (state.answers[index] === i ? ' selected' : '');
+    let cls = 'option-btn';
+    if (showInstant) {
+      if (i === q.correctDisplayIndex) cls += ' correct';
+      else if (i === chosen)           cls += ' wrong';
+      btn.disabled = true;
+    } else if (chosen === i) {
+      cls += ' selected';
+    }
+    btn.className = cls;
     btn.innerHTML = `
       <span class="option-letter">${getLetter(i)}</span>
       <span class="option-text">${text}</span>
@@ -157,21 +194,30 @@ function renderQuestion(index) {
     list.appendChild(btn);
   });
 
-  // Help button vinculado à questão atual
-  $('btn-help').onclick = () => openReportModal(q.id);
+  const fb = $('instant-feedback');
+  if (showInstant) {
+    const isCorrect = chosen === q.correctDisplayIndex;
+    fb.className = `instant-feedback ${isCorrect ? 'is-ok' : 'is-err'}`;
+    $('instant-feedback-title').textContent = isCorrect
+      ? 'Resposta correta!'
+      : `Resposta incorreta — Gabarito: ${getLetter(q.correctDisplayIndex)}`;
+    $('instant-feedback-body').textContent = q.explanation || '';
+  } else {
+    fb.className = 'instant-feedback hidden';
+  }
 
-  // Navigation buttons
+  $('btn-help').onclick = () => openReportModal(q.id);
   $('btn-prev').disabled = index === 0;
   $('btn-next').disabled = index === total - 1;
 
-  // Update dots
+  updateFlagButton();
   updateDots(index);
 }
 
 function selectOption(questionIndex, optionIndex) {
+  if (state.instantMode && state.answers[questionIndex] !== undefined) return;
   state.answers[questionIndex] = optionIndex;
   renderQuestion(questionIndex);
-  updateDots(questionIndex);
 }
 
 function buildDots() {
@@ -190,8 +236,9 @@ function updateDots(currentIndex) {
   const dots = document.querySelectorAll('.q-dot');
   dots.forEach((dot, i) => {
     dot.className = 'q-dot' +
-      (i === currentIndex          ? ' active'   : '') +
-      (state.answers[i] !== undefined ? ' answered' : '');
+      (i === currentIndex             ? ' active'   : '') +
+      (state.answers[i] !== undefined ? ' answered' : '') +
+      (state.flagged.has(i)           ? ' flagged'  : '');
   });
 }
 
@@ -207,6 +254,28 @@ function bindNavigation() {
   $('btn-submit').addEventListener('click', () => openSubmitModal());
   $('btn-confirm-submit').addEventListener('click', () => submitExam(false));
   $('btn-cancel-submit').addEventListener('click', () => $('submit-modal').classList.add('hidden'));
+}
+
+function bindShortcuts() {
+  document.addEventListener('keydown', (e) => {
+    const tag = e.target?.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    if (!$('submit-modal').classList.contains('hidden')) return;
+    if (!$('report-modal').classList.contains('hidden')) return;
+    if (!$('pause-overlay').classList.contains('hidden')) return;
+
+    const key = e.key.toLowerCase();
+    const map = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
+    if (key in map) {
+      const idx = map[key];
+      const q = state.questions[state.currentIndex];
+      if (q && idx < q.displayOptions.length) selectOption(state.currentIndex, idx);
+    } else if (e.key === 'ArrowLeft' && state.currentIndex > 0) {
+      renderQuestion(state.currentIndex - 1);
+    } else if (e.key === 'ArrowRight' && state.currentIndex < state.questions.length - 1) {
+      renderQuestion(state.currentIndex + 1);
+    }
+  });
 }
 
 function openSubmitModal() {
@@ -230,13 +299,16 @@ function submitExam(byTimer) {
   const score = calculateResult(state.questions, state.answers);
   const timeUsed = Math.round((Date.now() - state.startTime) / 1000);
 
+  const cleanConfig = { ...state.config };
+  delete cleanConfig.retryQuestions;
+
   const result = {
     date:     new Date().toISOString(),
     mode:     state.config.mode,
     byTimer,
     timeUsed,
     score,
-    config:   state.config
+    config:   cleanConfig
   };
 
   saveResult(result);

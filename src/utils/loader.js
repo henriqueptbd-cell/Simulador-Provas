@@ -131,4 +131,12 @@ function getStats() {
   return { totalQuestions: total, bySubject };
 }
 
-module.exports = { loadSubject, loadAll, getSubjectDirs, getStats, loadSubjectMeta, getCatalog, enrichQuestions };
+function getSubjectMetaExtras(subject) {
+  const qs = loadSubject(subject);
+  const courses = [...new Set(qs.flatMap(q => Array.isArray(q.courses) ? q.courses : []))];
+  const styles = [...new Set(qs.map(q => q.style).filter(Boolean))];
+  const exams = [...new Set(qs.map(q => q.exam).filter(Boolean))];
+  return { courses, styles, exams };
+}
+
+module.exports = { loadSubject, loadAll, getSubjectDirs, getStats, loadSubjectMeta, getCatalog, enrichQuestions, getSubjectMetaExtras };

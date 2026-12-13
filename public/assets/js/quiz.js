@@ -76,10 +76,10 @@ export function groupBySubject(details) {
 }
 
 export function getPerformanceLabel(pct) {
-  if (pct >= 90) return { label: 'Excelente!',        color: 'var(--green-700)' };
-  if (pct >= 70) return { label: 'Muito Bom!',        color: 'var(--green-500)' };
-  if (pct >= 50) return { label: 'Regular',           color: 'var(--gold-500)' };
-  return              { label: 'Precisa Melhorar',  color: 'var(--red-600)' };
+  if (pct >= 90) return { label: 'Excelente!',        color: 'var(--c-ok)' };
+  if (pct >= 70) return { label: 'Muito Bom!',        color: 'var(--c-brand-2)' };
+  if (pct >= 50) return { label: 'Regular',           color: 'var(--c-gold)' };
+  return              { label: 'Precisa Melhorar',  color: 'var(--c-err)' };
 }
 
 export function getLetter(i) { return LETTERS[i] || String(i + 1); }

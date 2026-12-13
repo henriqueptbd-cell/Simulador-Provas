@@ -14,16 +14,29 @@
 
   <header class="exam-header">
     <div class="container exam-header-inner">
-      <a href="/" class="exam-logo">📚 Simulado Provas</a>
+      <a href="/" class="exam-logo">
+        <span class="logo-icon" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+          </svg>
+        </span>
+        <span>Simulado Provas</span>
+      </a>
       <div class="exam-meta">
         <span id="progress-text">Carregando...</span>
       </div>
       <div id="timer-wrap" class="timer-wrap hidden">
-        <span class="timer-icon">⏱</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+        </svg>
         <span id="timer-display" class="timer-display">60:00</span>
       </div>
-      <button class="theme-toggle" aria-label="Modo escuro">🌙</button>
-      <button id="btn-pause" class="btn btn-icon hidden" title="Pausar simulado">⏸</button>
+      <button class="theme-toggle" aria-label="Modo escuro"></button>
+      <button id="btn-pause" class="btn btn-icon hidden" title="Pausar simulado" aria-label="Pausar simulado">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/>
+        </svg>
+      </button>
     </div>
     <div class="progress-bar-wrap">
       <div id="progress-bar" class="progress-bar" style="width:0%"></div>
@@ -50,13 +63,34 @@
 
         <div class="question-card">
           <div class="question-header">
-            <span id="question-number" class="question-number"></span>
-            <span id="question-subject" class="badge badge-subject"></span>
-            <span id="question-difficulty" class="badge"></span>
+            <div class="question-badges">
+              <span id="question-number" class="question-number"></span>
+              <span id="question-subject" class="badge badge-subject"></span>
+              <span id="question-difficulty" class="badge"></span>
+            </div>
+            <div class="question-tools">
+              <label class="instant-toggle" title="Exibe gabarito e comentário ao responder">
+                <input id="instant-mode-toggle" type="checkbox">
+                <span>Gabarito na hora</span>
+              </label>
+              <button type="button" id="btn-flag-q" class="btn-flag">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/>
+                </svg>
+                <span id="flag-label">Revisar depois</span>
+              </button>
+            </div>
           </div>
           <p id="question-statement" class="question-statement"></p>
           <div id="options-list" class="options-list"></div>
-          <button class="btn-help" id="btn-help">❓ Encontrou um problema nessa questão?</button>
+          <div id="instant-feedback" class="instant-feedback hidden">
+            <div id="instant-feedback-title" class="instant-feedback-title"></div>
+            <p id="instant-feedback-body"></p>
+          </div>
+          <div class="question-footer">
+            <span class="shortcut-hint">Atalhos: <kbd>1</kbd>–<kbd>4</kbd> ou <kbd>A</kbd>–<kbd>D</kbd> · <kbd>←</kbd> <kbd>→</kbd></span>
+            <button class="btn-help" id="btn-help">Encontrou um problema nessa questão?</button>
+          </div>
         </div>
 
         <!-- Navegação -->
