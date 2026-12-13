@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "inteligencia_artificial",
+    "discipline_label": "Inteligência Artificial",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "IA-B-001",
+      "subject": "inteligencia_artificial",
+      "topic": "busca_e_verificacao_de_dados",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Letícia prepara um seminário sobre o trabalho remoto em pequenas empresas e fez três pedidos na mesma tarde.\n\nNa base de busca acadêmica SciELO, procurou artigos com os termos que o professor indicou e recebeu uma lista vazia.\n\nNo assistente de IA que usa no dia a dia, pediu quatro artigos sobre o tema. Recebeu quatro referências completas, com autor, revista, volume, páginas e ano, sem nenhum link para a página em que cada artigo estaria publicado.\n\nNo mesmo assistente, numa conversa nova, anexou os dois artigos que o professor tinha indicado e perguntou o que eles concluem sobre produtividade. A resposta indicou a página de cada trecho usado.\n\nConsiderando como cada resposta foi produzida, avalie as afirmações a seguir:\n\nI. A lista vazia informa que o SciELO não tem nenhum artigo com aqueles termos, e Letícia pode trocar os termos ou a base de dados.\nII. As quatro referências do segundo pedido existem, porque cada uma traz revista, volume, páginas e ano no formato correto.\nIII. A página indicada facilita a conferência da resposta do terceiro pedido, e cada trecho ainda precisa ser conferido no artigo.\nIV. A resposta do terceiro pedido mostra o que os estudos sobre o tema concluem, porque o assistente leu os dois artigos anexados.\n\nÉ correto o que se afirma em:",
+      "options": [
+        "I e III, apenas.",
+        "I e II, apenas.",
+        "II, III e IV, apenas.",
+        "I, III e IV, apenas."
+      ],
+      "correctIndex": 0,
+      "explanation": "A alternativa A está correta. I é verdadeira: a lista vazia é um fato do sistema de busca (é preciso ajustar os termos). III é verdadeira: quando a IA cita páginas de um documento anexado, ela facilita a verificação (RAG), mas o humano ainda deve checar. II é falsa: a IA pode 'alucinar' referências perfeitamente formatadas (alucinação factual). IV é falsa: a IA não 'lê e compreende' de forma infalível como um humano; ela processa tokens e pode alucinar conclusões.",
+      "tags": [
+        "alucinacao",
+        "verificacao",
+        "rag"
+      ]
+    },
+    {
+      "id": "IA-B-002",
+      "subject": "inteligencia_artificial",
+      "topic": "busca_e_verificacao_de_dados",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Um jornalista está usando um assistente de IA para redigir uma matéria sobre economia circular. Para embasar o texto, ele pede: 'Cite três estudos científicos dos últimos dois anos que comprovam a redução de custos com a economia circular'. A IA responde prontamente com três citações completas, incluindo nomes de autores e universidades renomadas. Ao tentar acessar os links fornecidos, o jornalista descobre que as páginas não existem e que os autores não publicaram tais estudos.\n\nQual é o nome dado a esse fenômeno típico de modelos de linguagem (LLMs)?",
+      "options": [
+        "Overfitting, pois o modelo decorou os dados de treinamento.",
+        "Alucinação, que é a geração de informações plausíveis e bem formatadas, mas factualmente inexatas ou inventadas.",
+        "Erro de truncamento de contexto, pois o modelo esqueceu as instruções iniciais.",
+        "Viés de confirmação, pois o modelo inventou dados que confirmavam a ideia do jornalista."
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. A 'alucinação' em IA é justamente quando o modelo inventa informações (nomes, estudos, dados) que parecem perfeitamente reais e críveis, mas não têm base na realidade. A alternativa A é errada pois overfitting é um problema matemático de treinamento, não de invenção de fatos. A alternativa C é errada pois o modelo não esqueceu o pedido, ele o atendeu com dados falsos. A alternativa D é errada pois o modelo não tem intencionalidade ou crenças para sofrer viés de confirmação; ele apenas prevê a próxima palavra.",
+      "tags": [
+        "alucinacao",
+        "llm",
+        "verificacao_de_fatos"
+      ]
+    },
+    {
+      "id": "IA-B-003",
+      "subject": "inteligencia_artificial",
+      "topic": "busca_e_verificacao_de_dados",
+      "difficulty": "hard",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Uma empresa implementou um sistema de RAG (Geração Aumentada por Recuperação) para que sua IA responda a perguntas de funcionários baseando-se exclusivamente no manual de RH interno da empresa. O sistema funciona da seguinte forma: ele busca trechos relevantes no manual em PDF e os envia para a IA gerar a resposta. Um funcionário pergunta sobre a política de home office e a IA responde citando a página 12 do manual. O funcionário, ao conferir, percebe que a resposta está na página 15 e não na 12.\n\nNesse contexto de RAG, qual é a melhor conclusão sobre a falha do sistema?",
+      "options": [
+        "O sistema é totalmente inútil, pois se errou a página, errou a resposta.",
+        "Trata-se de uma alucinação de dados primários, pois o manual em PDF foi inventado pela IA.",
+        "É uma limitação de referência de citação; a IA gerou o conteúdo correto (baseado no manual), mas falhou em apontar a localização exata da fonte, o que exige revisão humana.",
+        "O erro é do funcionário, que não sabe usar o sistema e deveria ter perguntado o número da página diretamente."
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. Nos sistemas RAG, a IA pode gerar a resposta correta com base no documento recuperado, mas ainda pode cometer pequenos erros ao mapear a citação exata (a página). Isso mostra que o sistema é útil, mas a verificação humana da fonte primária continua sendo uma etapa essencial. A alternativa A é errada pois o conteúdo principal pode estar correto. A alternativa B é errada pois o manual existe, não foi inventado. A alternativa D é errada pois o sistema deve ser projetado para fornecer a referência correta, não é uma falha do usuário.",
+      "tags": [
+        "rag",
+        "citacao",
+        "verificacao"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "_meta": {
+    "discipline": "inteligencia_artificial",
+    "discipline_label": "Inteligência Artificial",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "IA-S-001",
+      "subject": "inteligencia_artificial",
+      "topic": "simbolico_vs_conexionista",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Um hospital público debate a implantação de um sistema de inteligência artificial para triagem. Um grupo defende o uso de um modelo simbólico, alegando que ele garante maior transparência e permite auditar facilmente a regra que motivou cada encaminhamento. Outro grupo prefere um modelo conexionista, argumentando que a extração de conhecimento em regras legíveis compromete a identificação de padrões complexos.\n\nAssinale a alternativa que descreve corretamente a distinção técnica estrutural entre as duas abordagens mencionadas.",
+      "options": [
+        "A estrutura conexionista exige o cadastro manual prévio de todas as variáveis clínicas, enquanto a simbólica descobre os vínculos médicos por conta própria durante o treinamento.",
+        "A estratégia simbólica atinge níveis superiores de acerto estatístico em imagens, enquanto a conexionista prioriza a clareza da explicação causal em detrimento do desempenho.",
+        "A arquitetura simbólica armazena o aprendizado em regras explícitas e legíveis, enquanto a conexionista dilui o conhecimento em conexões numéricas opacas dentro de redes neurais.",
+        "A abordagem simbólica distribui o conhecimento em pesos matemáticos ajustáveis, enquanto a conexionista concentra a tomada de decisão em um único nó central de processamento."
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. A IA simbólica (ou GOFAI) baseia-se em regras lógicas explícitas (como 'se febre > 39, então...'), sendo altamente interpretável. A IA conexionista (redes neurais) aprende ajustando milhões de pesos sinápticos em camadas ocultas, o que gera resultados complexos mas de difícil interpretação (caixa-preta). A alternativa A é errada pois inverte os conceitos. A alternativa B é errada pois redes neurais (conexionistas) são melhores em imagens. A alternativa D é errada pois redes neurais usam pesos distribuídos, não um nó central.",
+      "tags": [
+        "ia_simbolica",
+        "conexionismo",
+        "redes_neurais",
+        "explicabilidade"
+      ]
+    },
+    {
+      "id": "IA-S-002",
+      "subject": "inteligencia_artificial",
+      "topic": "simbolico_vs_conexionista",
+      "difficulty": "easy",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Uma empresa de software precisa criar um sistema especialista para calcular a folha de pagamento de seus funcionários. As regras de cálculo envolvem impostos fixos, faixas salariais bem definidas e benefícios que seguem leis trabalhistas rígidas. Se o salário for até X, desconta Y%; se tiver dependentes, soma Z. Não há exceções ambíguas. Qual abordagem de Inteligência Artificial é mais adequada para esse cenário?",
+      "options": [
+        "Um modelo conexionista (redes neurais profundas), pois ele aprende sozinho as regras de impostos.",
+        "Um modelo simbólico baseado em regras (sistemas especialistas), pois o problema exige lógica determinística, cálculos exatos e total transparência das regras.",
+        "Um modelo de processamento de linguagem natural (LLM), pois ele consegue ler a legislação e responder em texto.",
+        "Um algoritmo genético, pois ele evolui as regras de pagamento conforme o tempo passa."
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. Para problemas determinísticos, com regras explícitas, cálculo exato e que exigem auditoria (como impostos e folha de pagamento), a IA Simbólica (baseada em regras if/else) é a mais adequada e segura. A alternativa A é errada pois redes neurais são 'caixas-pretas' e podem errar cálculos exatos. A alternativa C é errada pois um LLM pode alucinar valores de impostos. A alternativa D é errada pois algoritmos genéticos são para otimização de problemas complexos, não para aplicar leis rígidas.",
+      "tags": [
+        "ia_simbolica",
+        "sistemas_especialistas",
+        "regras"
+      ]
+    },
+    {
+      "id": "IA-S-003",
+      "subject": "inteligencia_artificial",
+      "topic": "simbolico_vs_conexionista",
+      "difficulty": "hard",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Pesquisadores debatem qual abordagem de IA é mais promissora para o futuro. O Grupo A afirma que os modelos conexionistas (redes neurais) são superiores porque atingem altíssima performance em tarefas complexas de reconhecimento de padrões, como visão computacional e tradução. O Grupo B rebate dizendo que esses modelos falham em explicar o 'porquê' de suas decisões, o que é um risco em áreas críticas.\n\nQual é uma limitação intrínseca da abordagem conexionista moderna (Deep Learning) em relação à abordagem simbólica?",
+      "options": [
+        "A incapacidade de processar grandes volumes de dados, enquanto a simbólica processa dados em escala.",
+        "A dificuldade de explicar o raciocínio lógico (opacidade ou efeito 'caixa-preta'), pois o conhecimento fica distribuído em milhões de pesos numéricos.",
+        "A lentidão para treinar modelos em tarefas de reconhecimento de imagem.",
+        "A exigência de que um programador insira manualmente cada regra de decisão para o sistema funcionar."
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. A grande vantagem da IA simbólica é a explicabilidade (sabemos exatamente qual regra foi aplicada). A grande limitação da IA conexionista é a opacidade: o conhecimento é diluído em bilhões de parâmetros e não é facilmente traduzido em regras compreensíveis por humanos. A alternativa A é errada pois redes neurais são excelentes em grandes volumes de dados (Big Data). A alternativa C é errada pois o treinamento de redes neurais em visão computacional é justamente o que há de mais avançado. A alternativa D é errada pois inserir regras manualmente é característica da IA simbólica, não da conexionista.",
+      "tags": [
+        "deep_learning",
+        "explicabilidade",
+        "caixa_preta"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "inteligencia_artificial",
+    "discipline_label": "Inteligência Artificial",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "IA-V-001",
+      "subject": "inteligencia_artificial",
+      "topic": "uso_de_ia_e_vieses",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "No fórum de um grupo, dois integrantes apresentam o que encontraram ao usar um assistente de IA num projeto de sistema de cadastro.\n\nIntegrante 1: pediu “os cuidados legais para guardar dados pessoais dos usuários”. A resposta, bem organizada, segue a lei de proteção de dados de outro país.\n\nIntegrante 2: pediu “seis histórias curtas e fictícias de pessoas que começaram a carreira em tecnologia no Brasil”. Lidas uma a uma, as histórias são plausíveis. Lidas juntas, seguem o mesmo caminho: faculdade presencial de renome e estágio em multinacional. Ele refez o pedido acrescentando “para estudantes de cursos a distância de todo o país”, e as seis novas histórias repetiram o caminho.\n\nConsiderando a origem de cada problema, assinale a alternativa que apresenta a conclusão adequada para o grupo registrar.",
+      "options": [
+        "Os dois trazem dados falsos: o grupo precisa conferir em fonte primária a lei citada e cada caminho de carreira descrito.",
+        "Os dois vêm de pedidos incompletos, e basta acrescentar país, público e finalidade, como o integrante 2 começou a fazer.",
+        "Os dois vêm dos textos de treino, em que predomina material de outros países, e especificar o pedido mantém os dois problemas.",
+        "As origens diferem: o primeiro pedido omitiu o país; no segundo, o padrão vem do treinamento e resistiu ao novo pedido."
+      ],
+      "correctIndex": 3,
+      "explanation": "A alternativa D está correta. O problema 1 ocorreu porque o prompt não especificou o país, e a IA buscou o padrão mais comum em seu treinamento. O problema 2 revela um viés de treinamento (dados históricos focam em elites presenciais), que persistiu mesmo após a tentativa de correção do prompt. A alternativa A é errada pois as histórias são fictícias, não dados falsos a serem checados em fonte primária. A alternativa B é errada pois o integrante 2 tentou ajustar o prompt e mesmo assim a IA falhou. A alternativa C é errada pois generaliza as duas situações como se a especificação não resolvesse nenhuma.",
+      "tags": [
+        "vies_de_treinamento",
+        "prompt",
+        "alucinacao"
+      ]
+    },
+    {
+      "id": "IA-V-002",
+      "subject": "inteligencia_artificial",
+      "topic": "uso_de_ia_e_vieses",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Uma grande empresa de tecnologia utilizou um sistema de IA para analisar currículos e selecionar candidatos para vagas de liderança. O sistema foi treinado com os dados históricos de contratações da própria empresa, que, nos últimos 10 anos, contratou 85% de homens para esses cargos. Como resultado, a IA passou a penalizar currículos que continham a palavra 'mulheres' ou que indicavam pausas na carreira para cuidados familiares. Qual é a causa raiz desse problema?",
+      "options": [
+        "A IA foi programada deliberadamente com regras explícitas de discriminação de gênero por seus desenvolvedores.",
+        "O modelo aprendeu padrões de viés a partir dos dados históricos, refletindo a desigualdade que já existia na empresa.",
+        "O sistema não foi treinado com dados suficientes de mulheres, e por isso não reconhece suas competências.",
+        "O prompt utilizado pelos recrutadores estava mal formatado e induziu a IA a tomar decisões erradas."
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. Esse é um clássico exemplo de viés de dados de treinamento. A IA aprende a reproduzir os padrões dos dados que recebe; se o histórico é enviesado, o modelo perpetua o viés. A alternativa A é errada pois algoritmos de Machine Learning não são programados com regras explícitas, eles aprendem. A alternativa C é errada pois o problema não é a falta de dados, mas a qualidade enviesada dos dados existentes. A alternativa D é errada pois o problema não está no prompt do usuário, mas no treinamento do modelo.",
+      "tags": [
+        "vies",
+        "machine_learning",
+        "recrutamento"
+      ]
+    },
+    {
+      "id": "IA-V-003",
+      "subject": "inteligencia_artificial",
+      "topic": "uso_de_ia_e_vieses",
+      "difficulty": "hard",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Um estudante pede a um modelo de linguagem (LLM) um resumo sobre a história da vacinação no Brasil. O modelo produz um texto impecável, citando datas, cientistas e campanhas de saúde pública. No entanto, ao verificar as fontes, o estudante percebe que o texto mistura fatos ocorridos no Brasil com a história dos Estados Unidos e da Europa, inventando conexões que não existiram. Qual é a natureza desse fenômeno?",
+      "options": [
+        "Trata-se de uma alucinação factual isolada, pois o modelo inventou uma data específica.",
+        "O modelo sofreu de viés de confirmação, pois acreditava que a história brasileira era idêntica à americana.",
+        "É um viés de representação nos dados de treino, que, por serem majoritariamente estrangeiros, criam uma narrativa híbrida e fictícia.",
+        "Foi um erro de janela de contexto, pois o modelo se esqueceu do pedido inicial do estudante."
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. Quando os dados de treinamento são dominados por uma cultura ou país (no caso, EUA/Europa), o modelo tende a preencher lacunas de conhecimento de outros países com essas narrativas dominantes, criando distorções históricas e viés de representação. A alternativa A é errada pois não é uma alucinação isolada, mas um padrão sistêmico de mistura de contextos. A alternativa B é errada pois o modelo não tem 'crenças' ou 'consciência' para sofrer viés de confirmação humano. A alternativa D é errada pois não houve mudança de contexto, o erro está na base de conhecimento.",
+      "tags": [
+        "vies",
+        "dados_de_treino",
+        "representacao"
+      ]
+    }
+  ]
+}

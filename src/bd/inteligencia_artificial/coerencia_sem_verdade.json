@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "inteligencia_artificial",
+    "discipline_label": "Inteligência Artificial",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "IA-CO-001",
+      "subject": "inteligencia_artificial",
+      "topic": "coerencia_sem_verdade",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Um estudante de Administração comprou duas passagens para o mesmo trecho: uma com 60 dias de antecedência, por R$ 480, e outra com 5 dias, por R$ 1.150. Para um trabalho, pediu a um assistente de IA que explicasse a diferença. Trecho da resposta:\n\n“Sua primeira passagem custou R$ 480 e a segunda, R$ 1.150, uma alta de cerca de 140%. Isso acontece porque as companhias compram o combustível de cada voo na semana da partida, e o preço do combustível sobe à medida que a data se aproxima. Por isso quem compra cedo paga um combustível mais barato.”\n\nEle refez a conta da alta e foi conferir no site da companhia, que explica: “As tarifas são vendidas em classes com número limitado de assentos. Quando a classe mais barata esgota, o sistema passa a vender a seguinte, mais cara.”\n\nConsiderando a resposta e o que a conferência encontrou, assinale a alternativa com a conclusão adequada da investigação.",
+      "options": [
+        "Alucinação factual: a alta correta é de cerca de 240%, e o resto da explicação, sobre o combustível, pode ser usado no trabalho.",
+        "Coerência sem verdade: preços e conta conferem, mas a causa que sustenta a explicação está errada, e o argumento cai junto.",
+        "Viés de corpus: a resposta repete o ponto de vista das companhias aéreas, que predomina nos textos de treino do modelo.",
+        "Alucinação factual: o preço do combustível é um dado inventado e isolado, e o resto da explicação pode ser usado no trabalho."
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. A IA acertou os dados fornecidos e a matemática (140%), mas inventou uma causa falsa (o mito da compra de combustível na semana). Isso é 'coerência sem verdade': o texto parece lógico, mas a premissa causal é falsa, invalidando a conclusão. A alternativa A é errada pois a conta de 140% está correta (670/480 = 1.395). A alternativa C é errada pois não se trata de um viés de visão de mundo, mas de uma explicação técnica inventada. A alternativa D é errada pois a explicação inteira está comprometida, não é apenas um dado isolado.",
+      "tags": [
+        "coerencia_sem_verdade",
+        "alucinacao",
+        "pensamento_critico"
+      ]
+    },
+    {
+      "id": "IA-CO-002",
+      "subject": "inteligencia_artificial",
+      "topic": "coerencia_sem_verdade",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Um usuário pede a uma IA que explique o funcionamento de uma lei municipal fictícia criada por ele mesmo para um jogo de tabuleiro (Lei da Gravidade Zero). O usuário fornece os artigos e incisos da lei no prompt. A IA responde com um texto juridicamente perfeito, usando termos como 'caput', 'parágrafo único' e 'jurisprudência', explicando as consequências da lei de forma lógica e coesa, baseando-se estritamente no que o usuário digitou.\n\nNesse caso, a resposta da IA possui verdade factual sobre o mundo real?",
+      "options": [
+        "Sim, pois a IA utilizou a linguagem técnica correta do direito, o que garante a veracidade.",
+        "Sim, pois a IA conseguiu criar uma jurisprudência baseada em fatos reais.",
+        "Não, mas trata-se de uma alucinação, pois a IA inventou artigos que o usuário não pediu.",
+        "Não, mas a resposta é coerente e útil dentro do contexto ficcional fornecido pelo usuário, não sendo uma alucinação."
+      ],
+      "correctIndex": 3,
+      "explanation": "A alternativa D está correta. A IA processou os dados fictícios fornecidos pelo usuário e gerou uma resposta logicamente coerente com eles. Como o usuário delimitou o contexto (jogo de tabuleiro), a IA não está 'alucinando' ou tentando enganar; ela está sendo criativa e lógica dentro de um escopo definido. A alternativa A é errada pois a linguagem formal não garante verdade sobre o mundo real. A alternativa B é errada pois a jurisprudência citada é fictícia. A alternativa C é errada pois a IA não inventou artigos, ela usou os que o usuário forneceu.",
+      "tags": [
+        "coerencia",
+        "contexto",
+        "criatividade"
+      ]
+    },
+    {
+      "id": "IA-CO-003",
+      "subject": "inteligencia_artificial",
+      "topic": "coerencia_sem_verdade",
+      "difficulty": "hard",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Durante uma pesquisa sobre a história da computação, um aluno pergunta à IA quem foi o inventor do primeiro computador eletrônico digital. A IA responde coerentemente: 'O primeiro computador foi o ENIAC, inventado por John von Neumann em 1945 na Universidade de Harvard'. O aluno, ao pesquisar em fontes confiáveis, descobre que o ENIAC foi criado por John Mauchly e J. Presper Eckert na Universidade da Pensilvânia, e que von Neumann apenas contribuiu com a arquitetura lógica.\n\nPor que esse tipo de erro é classificado como 'coerência sem verdade' e não apenas como uma simples falha de digitação?",
+      "options": [
+        "Porque a IA forneceu uma resposta estruturada, com nomes reais, local e data plausíveis, mas que combinou erroneamente os fatos (von Neumann com Harvard), criando uma falsa verdade que parece lógica.",
+        "Porque a IA cometeu um erro de matemática ao calcular a data de 1945.",
+        "Porque a IA não teve acesso à internet no momento da resposta e, por isso, não pôde pesquisar os dados corretos.",
+        "Porque o aluno formulou uma pergunta muito difícil, o que sobrecarregou a janela de contexto da IA e gerou o erro."
+      ],
+      "correctIndex": 0,
+      "explanation": "A alternativa A está correta. A 'coerência sem verdade' ocorre quando a IA gera um texto que faz todo o sentido lógico e sintático, usando entidades reais (von Neumann, Harvard, ENIAC, 1945), mas cuja combinação é factualmente falsa. Isso engana o leitor porque parece uma resposta altamente especializada e bem escrita. A alternativa B é errada pois o ano de 1945 está correto. A alternativa C é errada pois o modelo não 'pesquisa' em tempo real a menos que use ferramentas específicas. A alternativa D é errada pois o problema não é de limite de contexto, mas de associação alucinada no treinamento.",
+      "tags": [
+        "coerencia_sem_verdade",
+        "historia_da_computacao",
+        "alucinacao"
+      ]
+    }
+  ]
+}

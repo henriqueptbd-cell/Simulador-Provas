@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "inteligencia_artificial",
+    "discipline_label": "Inteligência Artificial",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "IA-A-001",
+      "subject": "inteligencia_artificial",
+      "topic": "etica_e_algoritmos",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Um aplicativo de entrega de comida ajustou o sistema que ordena os restaurantes na tela inicial. O ajuste tem um objetivo declarado: aumentar o número de pedidos entregues por hora. Em seis meses, esse número subiu 25%. No mesmo período, a presença de restaurantes pequenos de bairro entre os dez primeiros da tela caiu de 40% para 15%. O relatório interno mostra que esses restaurantes levam, em média, 12 minutos a mais para preparar um pedido do que as grandes redes. Aos donos de restaurantes, a equipe técnica respondeu que o sistema “não tem preferência por grandes redes; ele apenas mostra primeiro o que sai mais rápido”.\n\nConsiderando o que a situação descreve, qual leitura da resposta da equipe técnica se sustenta? Assinale a alternativa correta.",
+      "options": [
+        "A resposta descreve o mecanismo, mas omite que priorizar o que sai mais rápido foi uma escolha da empresa, que aqui afasta os restaurantes pequenos.",
+        "A resposta esconde que os dados de treinamento reuniam anos de pedidos concentrados nas grandes redes, e o sistema reproduziu essa desigualdade.",
+        "A resposta se sustenta, e a queda cabe aos restaurantes pequenos, que precisam preparar os pedidos em menos tempo para voltar à tela.",
+        "A resposta é falsa: a queda de 40% para 15% em seis meses mostra que a empresa decidiu favorecer as grandes redes na tela inicial."
+      ],
+      "correctIndex": 0,
+      "explanation": "A alternativa A está correta. A empresa afirma que o algoritmo é 'neutro' e apenas otimiza o tempo, mas a decisão de usar o tempo de entrega como critério principal de ranqueamento é uma escolha humana (e de negócio) que gera um impacto desproporcional nos pequenos negócios. A alternativa B é errada pois não há menção a dados históricos de treino, mas sim a um ajuste recente de regra. A alternativa C é errada pois culpa os restaurantes pela desigualdade estrutural do algoritmo. A alternativa D é errada pois a empresa não necessariamente 'decidiu' favorecer grandes redes como intenção principal, mas o fez via critério de otimização.",
+      "tags": [
+        "etica_algoritmica",
+        "vies",
+        "ranqueamento"
+      ]
+    },
+    {
+      "id": "IA-A-002",
+      "subject": "inteligencia_artificial",
+      "topic": "etica_e_algoritmos",
+      "difficulty": "hard",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Um banco implementou um modelo de IA para aprovar empréstimos. Para evitar discriminação racial, os desenvolvedores removeram a variável 'raça' e 'cor da pele' da base de dados. No entanto, ao analisar os resultados, descobriu-se que a IA negava empréstimos com muito mais frequência para pessoas que moravam em determinados CEPs periféricos. Qual conceito ético explica esse fenômeno?",
+      "options": [
+        "Transparência algorítmica, pois o banco deixou claro como o algoritmo funciona.",
+        "Proxy variable (variável substituta), onde o CEP atua como um substituto para a raça, perpetuando a discriminação indireta.",
+        "Privacidade diferencial, pois os dados de localização das pessoas foram expostos pelo modelo.",
+        "Overfitting, pois o modelo decorou os dados de treinamento e está errando nas previsões."
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. Mesmo removendo a variável explícita (raça), outras variáveis correlacionadas (como CEP, renda, escolaridade) podem atuar como 'proxies' (substitutas), fazendo com que o algoritmo reproduza a discriminação de forma indireta. A alternativa A é errada pois não se trata de transparência, mas de efeito discriminatório oculto. A alternativa C é errada pois o problema não é vazamento de dados, mas o uso enviesado de dados socioeconômicos. A alternativa D é errada pois o problema não é de generalização do modelo, mas de correlação espúria com variáveis sensíveis.",
+      "tags": [
+        "etica",
+        "proxy_variable",
+        "discriminacao_algoritmica"
+      ]
+    },
+    {
+      "id": "IA-A-003",
+      "subject": "inteligencia_artificial",
+      "topic": "etica_e_algoritmos",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Uma rede social alterou seu algoritmo de recomendação com o objetivo de maximizar o 'tempo de tela' dos usuários. Após a mudança, o engajamento subiu 30%, mas relatórios internos mostraram um aumento de 45% na circulação de notícias falsas e discursos de ódio, pois esse tipo de conteúdo gera mais interações. O conselho da empresa precisa decidir se mantém ou não o novo algoritmo.\n\nQual é a principal tensão ética presente nesta situação?",
+      "options": [
+        "A empresa está perdendo dinheiro com a mudança, pois notícias falsas afastam anunciantes.",
+        "Há um conflito entre o objetivo de negócio (lucro e engajamento) e o dever de não causar danos sociais à comunidade de usuários.",
+        "O algoritmo é tecnicamente falho, pois não consegue distinguir notícias verdadeiras de falsas, o que é um problema de engenharia.",
+        "O conselho não tem responsabilidade sobre o algoritmo, pois ele foi criado por uma equipe técnica externa."
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. A tensão ética surge quando o sucesso financeiro ou técnico (maximizar tempo de tela) entra em conflito direto com o bem-estar social (evitar a proliferação de desinformação e ódio). A alternativa A é errada pois o texto não menciona perdas financeiras, mas ganhos de engajamento. A alternativa C é errada pois, embora seja um desafio técnico, a essência do dilema é a escolha ética de negócio. A alternativa D é errada pois a empresa (e seu conselho) é sempre responsável pelas ferramentas que coloca no mercado.",
+      "tags": [
+        "etica",
+        "algoritmo_de_recomendacao",
+        "desinformacao"
+      ]
+    }
+  ]
+}

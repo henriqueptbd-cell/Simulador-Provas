@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "inteligencia_artificial",
+    "discipline_label": "Inteligência Artificial",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "IA-C-001",
+      "subject": "inteligencia_artificial",
+      "topic": "competencias_e_taxonomia",
+      "difficulty": "hard",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Na revisão entre pares, um estudante recebe a análise de uma colega sobre a seguinte história: Lia trabalha no suporte técnico de uma empresa e usava um assistente de IA para entender depressa cada sistema novo que a empresa adotava. Quando o sistema principal foi trocado por uma versão lançada naquele mês, o assistente só respondia com informações da versão antiga, e Lia precisou estudar o manual novo e ensinar a equipe.\n\nA análise recebida da colega diz: “Competência: aprender por conta própria e se ajustar a mudanças. Situação 1: Em declínio (Diminishing), porque hoje a IA faz isso. Situação 2: Duradoura (Enduring), porque é muito importante.”\n\nConsiderando o que sustenta uma classificação, o retorno mais adequado para a colega é:",
+      "options": [
+        "Aprovar as duas categorias, porque o assistente ajudou Lia numa situação e falhou na outra, e isso basta para classificar.",
+        "Trocar a competência escolhida por outra da lista, porque aprender por conta própria fica de fora da taxonomia Bailey.",
+        "Manter a análise como está, porque cada situação recebeu uma categoria, e a taxonomia admite mais de uma resposta como certa.",
+        "Escrever, antes de cada categoria, o que o assistente fez e o que ficou com Lia naquela situação, e depois classificá-la."
+      ],
+      "correctIndex": 3,
+      "explanation": "A alternativa D está correta. Para classificar uma competência de forma robusta, é necessário analisar o contexto e a divisão de tarefas (o que a IA faz e o que o humano faz). A colega pulou direto para a classificação sem justificar as evidências (quem fez o quê em cada cenário). A alternativa A é errada pois a classificação exige justificativa baseada nas tarefas, não apenas no resultado. A alternativa B é errada pois a competência está correta. A alternativa C é errada pois a taxonomia não aceita qualquer resposta; exige critérios claros.",
+      "tags": [
+        "taxonomia",
+        "competencias",
+        "ia_e_trabalho"
+      ]
+    },
+    {
+      "id": "IA-C-002",
+      "subject": "inteligencia_artificial",
+      "topic": "competencias_e_taxonomia",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Um analista de dados utilizava a competência de 'criar gráficos complexos no Excel' para justificar seu cargo. Com a chegada de ferramentas de IA generativa que criam gráficos a partir de comandos de texto simples, a empresa percebeu que essa tarefa específica tornou-se muito rápida e automatizada. No entanto, a empresa ainda precisa de alguém para interpretar os gráficos, tirar conclusões de negócio e decidir as estratégias.\n\nSegundo as taxonomias de competências na era da IA, como classificar a competência 'criar gráficos no Excel' versus a competência 'interpretar dados e tomar decisões'?",
+      "options": [
+        "Criar gráficos no Excel é uma competência Duradoura (Enduring), e interpretar dados é uma competência Em declínio (Diminishing).",
+        "Criar gráficos no Excel tende a ser uma competência Em declínio (Diminishing), enquanto interpretar dados e tomar decisões é uma competência Duradoura (Enduring).",
+        "Ambas são competências Em declínio (Diminishing), pois a IA logo fará as duas coisas sozinha.",
+        "Ambas são competências Emergentes (Emerging), pois dependem exclusivamente do uso da IA para existirem."
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. A habilidade técnica de 'apertar botões' para criar gráficos está se tornando obsoleta (Diminishing) com a automação. Já a capacidade de interpretar o contexto, julgar os dados e tomar decisões estratégicas é uma habilidade humana complexa que a IA ainda não substitui (Enduring). A alternativa A é errada pois inverte os conceitos. A alternativa C é errada pois a tomada de decisão contextual ainda exige o fator humano. A alternativa D é errada pois Emergente (Emerging) seria uma competência nova criada pela IA, como 'saber fazer prompts eficientes'.",
+      "tags": [
+        "taxonomia",
+        "diminishing",
+        "enduring"
+      ]
+    },
+    {
+      "id": "IA-C-003",
+      "subject": "inteligencia_artificial",
+      "topic": "competencias_e_taxonomia",
+      "difficulty": "hard",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Com a popularização dos assistentes de IA no ambiente corporativo, surgiram novas demandas no perfil dos profissionais. Um gerente de RH nota que os funcionários mais valorizados não são mais apenas os que digitam mais rápido ou redigem melhor, mas aqueles que conseguem avaliar criticamente as respostas da IA, corrigir as 'alucinações' e adaptar os comandos (prompts) para obter resultados precisos.\n\nConsiderando a taxonomia de competências (Bailey), como é classificada essa nova habilidade de 'interagir e avaliar criticamente a IA'?",
+      "options": [
+        "Competência Em declínio (Diminishing), pois logo as IAs ficarão tão boas que não precisarão de avaliação crítica.",
+        "Competência Duradoura (Enduring), pois já existia na época das máquinas de escrever.",
+        "Competência Emergente (Emerging), pois é uma nova habilidade que surge e se torna essencial no contexto atual de trabalho com IA.",
+        "Competência Neutra, pois não afeta a produtividade da empresa, apenas a satisfação pessoal do funcionário."
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. Competências Emergentes (Emerging) são aquelas que ganham nova relevância ou surgem devido a mudanças tecnológicas no ambiente de trabalho. Saber interagir com IA (prompt engineering) e avaliar suas respostas é uma competência emergente crucial. A alternativa A é errada pois a avaliação crítica humana será cada vez mais necessária como 'humano no loop'. A alternativa B é errada pois essa é uma habilidade nova, não existia antes. A alternativa D é errada pois essa habilidade impacta diretamente a qualidade e a produtividade.",
+      "tags": [
+        "taxonomia",
+        "emerging",
+        "prompt_engineering"
+      ]
+    }
+  ]
+}

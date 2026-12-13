@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "inteligencia_artificial",
+    "discipline_label": "Inteligência Artificial",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "IA-E-001",
+      "subject": "inteligencia_artificial",
+      "topic": "etica_e_exclusao_digital",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "A prefeitura de uma cidade passou a atender pedidos de documentos e de serviços só com hora marcada pelo aplicativo. As filas acabaram, e os seis guichês, que antes atendiam por ordem de chegada, passaram a atender o dobro de pessoas por dia, com a agenda cheia. Quem não tem celular ou internet ficou sem caminho: no mês passado, 180 pessoas chegaram ao posto sem hora marcada e foram orientadas a voltar com agendamento. Numa reunião sobre o assunto, cinco pessoas descreveram o problema, cada uma de um jeito.\nDados fictícios, criados para esta questão.\n\nA descrição que trata o problema como uma tensão ética é a de quem diz que:",
+      "options": [
+        "dois guichês sem hora marcada atendem quem não tem celular, e a fila de quem agendou cresce: esse custo cai sobre quem agendou.",
+        "a prefeitura esqueceu quem não tem celular, e basta voltar a atender sem hora marcada, como antes, para o problema acabar de vez.",
+        "o problema está no aplicativo, que é difícil de usar; com um aplicativo mais simples, quem hoje não agenda passa a agendar.",
+        "o acesso ao serviço é um direito de todos, com ou sem celular, e a prefeitura tem o dever de garantir o aplicativo e o guichê."
+      ],
+      "correctIndex": 0,
+      "explanation": "A alternativa A está correta. Uma tensão ética ocorre quando há um conflito legítimo de valores ou de direitos entre grupos diferentes. Ao apontar que destinar guichês para quem não tem celular vai gerar um custo (fila maior) para quem usa o app, a pessoa reconhece o trade-off ético. A alternativa B é errada pois ignora os ganhos de eficiência relatados. A alternativa C é errada pois simplifica o problema tecnocrático. A alternativa D é errada pois apenas cita o dever legal, sem refletir sobre como operacionalizar o conflito de recursos.",
+      "tags": [
+        "etica",
+        "exclusao_digital",
+        "politicas_publicas"
+      ]
+    },
+    {
+      "id": "IA-E-002",
+      "subject": "inteligencia_artificial",
+      "topic": "etica_e_exclusao_digital",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Uma escola pública decidiu adotar um sistema de IA para corrigir redações dos alunos do ensino médio, prometendo feedback instantâneo e mais tempo livre para os professores prepararem aulas. No entanto, a escola fica em uma região rural onde muitos alunos não têm computador em casa e fazem as atividades digitadas pelo celular. O sistema da IA foi treinado apenas com redações de escolas particulares de grandes centros urbanos.\n\nConsiderando a ética no uso de IA na educação, quais são os dois principais riscos dessa implementação?",
+      "options": [
+        "O risco de os professores ficarem preguiçosos e o risco de os alunos aprenderem a usar a IA para trapacear.",
+        "O risco de a IA quebrar por falta de internet e o risco de os celulares dos alunos serem incompatíveis.",
+        "O risco de exclusão digital (falta de equidade de acesso) e o risco de viés cultural no treinamento da IA.",
+        "O risco de a IA demorar muito para corrigir e o risco de os pais não concordarem com a tecnologia."
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. A situação apresenta dois problemas éticos claros: 1) Exclusão digital, pois a solução exige recursos que os alunos rurais não têm; 2) Viés de treinamento, pois a IA treinada com dados de elite urbana não compreenderá a realidade sociocultural dos alunos rurais. A alternativa A é errada pois são suposições negativas sobre o comportamento humano, não riscos estruturais da IA. A alternativa B é errada pois são problemas operacionais, não éticos. A alternativa D é errada pois não aborda os problemas reais apresentados no texto.",
+      "tags": [
+        "educacao",
+        "exclusao_digital",
+        "vies_cultural"
+      ]
+    },
+    {
+      "id": "IA-E-003",
+      "subject": "inteligencia_artificial",
+      "topic": "etica_e_exclusao_digital",
+      "difficulty": "easy",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Muitas empresas têm substituído o atendimento humano por chatbots (assistentes virtuais) em seus sites e aplicativos. Um cliente idoso, não familiarizado com tecnologia, tenta resolver um problema de cobrança e fica preso em um ciclo infinito de menus automatizados, sem conseguir falar com uma pessoa real.\n\nDo ponto de vista da exclusão digital e da ética no design de sistemas, qual é a melhor prática que a empresa deveria adotar?",
+      "options": [
+        "Substituir o chatbot por um atendimento exclusivamente por e-mail, pois é mais fácil para os idosos.",
+        "Cobrar uma taxa extra para quem precisar de atendimento humano, pois isso desafoga o sistema.",
+        "Deixar claro no início do atendimento que se trata de uma IA e sempre oferecer uma opção de transbordo para um atendente humano.",
+        "Treinar o chatbot com gírias e linguagem de internet para que ele pareça mais humano e acolhedor."
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. A ética no design de sistemas (Design Ético) exige transparência sobre o uso de IA e garante que o usuário tenha sempre a opção de falar com um humano, evitando a chamada 'barreira digital'. A alternativa A é errada pois o e-mail também exige letramento digital. A alternativa B é errada pois penaliza financeiramente o usuário por uma limitação do sistema. A alternativa D é errada pois não resolve o problema de acesso do idoso e pode torná-lo ainda mais confuso.",
+      "tags": [
+        "chatbot",
+        "exclusao_digital",
+        "design_etico"
+      ]
+    }
+  ]
+}

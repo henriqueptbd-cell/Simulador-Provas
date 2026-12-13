@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "inteligencia_artificial",
+    "discipline_label": "Inteligência Artificial",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "IA-P-001",
+      "subject": "inteligencia_artificial",
+      "topic": "privacidade_e_janela_de_contexto",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Marcela é assistente de um escritório de contabilidade e usa uma ferramenta de IA que não guarda lembranças de uma conversa para outra e cujo treinamento terminou antes de ela começar a usá-la.\n\nNa segunda-feira, numa conversa, ela colou a tabela de honorários do escritório, documento interno que só os sócios e ela conhecem, e pediu um resumo.\n\nNa terça-feira de manhã, abriu uma conversa nova e pediu um texto “bem descontraído, com gírias” para a página do escritório numa rede social. À tarde, na mesma conversa, colou o e-mail de um cliente que pergunta quanto custa abrir uma empresa e escreveu: “Responda ao cliente com os valores da tabela de honorários que mandei ontem.”\n\nConsiderando o que o modelo lê quando Marcela envia o pedido da tarde, avalie as afirmações a seguir:\n\nI. O pedido descontraído da manhã continua no texto que o modelo lê antes de escrever a resposta ao cliente.\nII. Os valores da tabela chegam ao modelo porque o pedido diz qual documento usar e quando ele foi enviado.\nIII. Além do que Marcela escreveu na conversa de terça, a janela pode conter um texto da empresa que fornece a ferramenta, que Marcela não escreveu e não consegue ver.\nIV. Os valores da tabela podem chegar à resposta pelo treinamento, porque o modelo leu uma quantidade enorme de textos antes de Marcela usá-lo.\n\nÉ correto o que se afirma em:",
+      "options": [
+        "II, III e IV, apenas.",
+        "I e II, apenas.",
+        "I e III, apenas.",
+        "II e IV, apenas."
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. I é verdadeira: como a conversa da manhã e a da tarde são a mesma, o histórico (janela de contexto) inclui o pedido anterior. III é verdadeira: modelos muitas vezes recebem um 'system prompt' invisível da empresa para guiar seu comportamento. II é falsa: a IA não tem memória entre conversas e não 'sabe' o que foi enviado ontem. IV é falsa: o treinamento do modelo terminou antes de Marcela usá-lo, então dados privados e recentes não estão no treinamento.",
+      "tags": [
+        "privacidade",
+        "janela_de_contexto",
+        "seguranca"
+      ]
+    },
+    {
+      "id": "IA-P-002",
+      "subject": "inteligencia_artificial",
+      "topic": "privacidade_e_janela_de_contexto",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Um desenvolvedor está utilizando uma API de um modelo de linguagem (LLM) para criar um chatbot de atendimento ao cliente para uma clínica médica. Para economizar recursos e tornar as respostas mais rápidas, ele programou o sistema para enviar ao modelo apenas as últimas 5 mensagens trocadas entre o paciente e o bot. Um paciente, no início da conversa, informou que é alérgico a dipirona. Após 10 trocas de mensagens, o bot sugere um remédio que contém dipirona.\n\nQual conceito técnico explica a falha do chatbot?",
+      "options": [
+        "Alucinação de dados, pois o modelo inventou a alergia do paciente.",
+        "Estouro (ou limite) da janela de contexto, que fez com que a informação inicial sobre a alergia fosse descartada da memória de curto prazo do modelo.",
+        "Vazamento de dados, pois o modelo acessou o prontuário médico do paciente sem permissão.",
+        "Viés de treinamento, pois o modelo foi treinado para receitar dipirona para todos."
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. LLMs têm uma 'janela de contexto' limitada (a quantidade de tokens que eles conseguem ler de uma vez). Ao programar o sistema para enviar apenas as últimas 5 mensagens, o desenvolvedor cortou a informação crucial que estava no início da conversa (a alergia), causando o erro. A alternativa A é errada pois o modelo não inventou a alergia, ela foi esquecida. A alternativa C é errada pois não houve acesso indevido a prontuários, apenas descarte de contexto. A alternativa D é errada pois não se trata de uma tendência do treinamento, mas de uma falha de design do sistema.",
+      "tags": [
+        "janela_de_contexto",
+        "llm",
+        "memoria"
+      ]
+    },
+    {
+      "id": "IA-P-003",
+      "subject": "inteligencia_artificial",
+      "topic": "privacidade_e_janela_de_contexto",
+      "difficulty": "easy",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Uma funcionária está usando o ChatGPT (ou ferramenta similar) em seu computador de trabalho para redigir um e-mail comum. No meio da conversa, ela precisa tirar uma dúvida sobre um contrato superconfidencial da empresa que contém dados bancários de clientes. Ela pensa em colar o contrato na mesma conversa que já estava aberta.\n\nDo ponto de vista da segurança da informação e do funcionamento das ferramentas de IA, qual é a atitude mais segura?",
+      "options": [
+        "Colar o contrato na conversa atual, pois a IA apaga os dados automaticamente após gerar a resposta.",
+        "Iniciar uma nova conversa (chat) e colar apenas as informações estritamente necessárias, anonimizando os dados sensíveis (como nomes e números de contas).",
+        "Colar o contrato na conversa atual, pois o histórico da conversa é criptografado de ponta a ponta no servidor da empresa.",
+        "Enviar o contrato em formato de imagem (print), pois a IA não consegue ler textos em imagens, garantindo o sigilo."
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. A melhor prática de segurança é sempre iniciar uma nova conversa (para não misturar contextos) e anonimizar/pseudonimizar dados sensíveis antes de enviá-los a ferramentas externas de IA, evitando vazamento de dados. A alternativa A é errada pois as ferramentas podem reter dados para treinamento ou auditoria. A alternativa C é errada pois, a menos que seja uma instância corporativa fechada, o tráfego não é totalmente privado. A alternativa D é errada pois os modelos multimodais atuais (como GPT-4V) conseguem ler imagens perfeitamente.",
+      "tags": [
+        "seguranca_da_informacao",
+        "privacidade",
+        "boas_praticas"
+      ]
+    }
+  ]
+}
