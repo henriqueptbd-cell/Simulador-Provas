@@ -1,0 +1,172 @@
+[
+  {
+    "id": "CETESB-DA-001",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "direito_administrativo",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "A organização da Administração Pública pode ocorrer por meio de centralização ou descentralização. Quando o Estado cria uma nova entidade, como uma autarquia ou uma empresa pública, para exercer determinada atividade administrativa, ocorre o fenômeno da:",
+    "options": [
+      "Desconcentração administrativa, pois há distribuição interna de competências.",
+      "Descentralização administrativa por outorga, pois a titularidade e a execução da atividade são transferidas para a nova entidade.",
+      "Centralização administrativa, pois a atividade continua vinculada ao núcleo central do poder.",
+      "Desconcentração por delegação, pois a execução é transferida, mas a titularidade permanece com o Estado."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A descentralização ocorre quando o Estado cria entidades (Administração Indireta) e transfere a elas a titularidade e a execução do serviço (outorga). A alternativa A é errada pois a desconcentração é a distribuição interna de competências dentro da mesma pessoa jurídica (ex: criação de secretarias). A alternativa C é errada pois a centralização é a execução direta pelo Estado. A alternativa D é errada pois a delegação ocorre para particulares (concessão/permissão), não para a criação de entidades.",
+    "tags": ["organizacao_administrativa", "descentralizacao", "administracao_indireta"]
+  },
+  {
+    "id": "CETESB-DA-002",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "direito_administrativo",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Sobre as entidades que compõem a Administração Pública Indireta, assinale a alternativa que apresenta uma característica correta das Autarquias.",
+    "options": [
+      "São pessoas jurídicas de direito privado, criadas por lei, para exercer atividades econômicas.",
+      "Têm personalidade jurídica de direito público, sendo criadas por lei para exercer atividades típicas da Administração Pública.",
+      "Seu capital social é formado exclusivamente por capital particular, visando ao lucro.",
+      "São criadas por meio de decreto do Poder Executivo e não possuem patrimônio próprio."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. As autarquias são pessoas jurídicas de direito público, criadas por lei específica, para executar atividades típicas da Administração (como o INSS ou uma universidade federal). A alternativa A é errada pois descreve as empresas públicas ou sociedades de economia mista. A alternativa C é errada pois autarquias não visam ao lucro e não têm capital particular. A alternativa D é errada pois a criação de autarquia exige lei específica, não decreto.",
+    "tags": ["administracao_indireta", "autarquias", "personalidade_juridica"]
+  },
+  {
+    "id": "CETESB-DA-003",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "direito_administrativo",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Os atos administrativos possuem atributos que os diferenciam dos atos privados. O atributo que permite à Administração Pública executar diretamente suas decisões, sem a necessidade de autorização prévia do Poder Judiciário, é denominado:",
+    "options": [
+      "Presunção de legitimidade",
+      "Imperatividade",
+      "Autoexecutoriedade",
+      "Tipicidade"
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A autoexecutoriedade permite que a Administração execute seus próprios atos (ex: apreender mercadorias vencidas, multar) sem precisar de ordem judicial prévia, nos limites da lei. A alternativa A é errada pois a presunção de legitimidade é a característica de o ato ser considerado válido até que se prove o contrário. A alternativa B é errada pois a imperatividade impõe obrigações a terceiros independentemente da concordância. A alternativa D é errada pois a tipicidade é o atributo que exige que o ato corresponda a uma figura definida em lei.",
+    "tags": ["atos_administrativos", "atributos", "autoexecutoriedade"]
+  },
+  {
+    "id": "CETESB-DA-004",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "direito_administrativo",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "São elementos ou requisitos de validade do ato administrativo, EXCETO:",
+    "options": [
+      "Competência",
+      "Finalidade",
+      "Motivo",
+      "Publicidade"
+    ],
+    "correctIndex": 3,
+    "explanation": "A alternativa D está correta (por ser a resposta a ser assinalada como EXCETO). Os cinco elementos do ato administrativo são: Competência, Finalidade, Forma, Motivo e Objeto (COFIFOMOB). A Publicidade é um princípio e também um requisito de eficácia do ato, mas não é um dos elementos formadores do ato. As alternativas A, B e C são erradas como resposta, pois listam elementos corretos do ato administrativo.",
+    "tags": ["atos_administrativos", "elementos", "cofifomob"]
+  },
+  {
+    "id": "CETESB-DA-005",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "direito_administrativo",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "A Administração Pública, para garantir o interesse da coletividade, exerce diversos poderes. Aquele que permite à Administração restringir ou condicionar o uso de bens e o exercício de direitos e atividades individuais em benefício do interesse público (como a fiscalização de estabelecimentos comerciais) é o Poder:",
+    "options": [
+      "Hierárquico",
+      "Disciplinar",
+      "Regulamentar",
+      "De Polícia"
+    ],
+    "correctIndex": 3,
+    "explanation": "A alternativa D está correta. O Poder de Polícia é a faculdade de limitar e condicionar o exercício de direitos individuais em prol do interesse público (ex: vigilância sanitária, trânsito, fiscalização ambiental). A alternativa A é errada pois o Poder Hierárquico organiza e ordena a estrutura interna da Administração. A alternativa B é errada pois o Poder Disciplinar aplica punições a servidores e contratados. A alternativa C é errada pois o Poder Regulamentar é a competência do Chefe do Executivo para editar decretos.",
+    "tags": ["poderes_administrativos", "poder_de_policia", "fiscalizacao"]
+  },
+  {
+    "id": "CETESB-DA-006",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "direito_administrativo",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Sobre a acumulação de cargos, empregos e funções públicas, a Constituição Federal prevê a regra da proibição, admitindo exceções. É permitida a acumulação quando houver compatibilidade de horários e se tratar de:",
+    "options": [
+      "Dois cargos de técnico administrativo em órgãos públicos distintos.",
+      "Um cargo de professor em uma universidade pública e um cargo de técnico administrativo em uma autarquia federal.",
+      "Dois cargos de professor, desde que em instituições públicas e mediante concurso.",
+      "Um cargo público e uma função de confiança em empresa privada."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A Constituição (Art. 37, XVI) permite a acumulação remunerada de dois cargos de professor (alínea 'a'), um de professor com outro técnico ou científico (alínea 'b'), ou dois cargos/empregos privativos de profissionais de saúde (alínea 'c'), sempre com compatibilidade de horários. A alternativa A é errada pois a acumulação de dois cargos de técnico administrativo é vedada. A alternativa B é errada pois mistura professor com técnico, o que só é permitido se o cargo for 'técnico ou científico' (o técnico administrativo não se enquadra nessa exceção). A alternativa D é errada pois a regra é para cargos públicos, e a compatibilidade com a iniciativa privada é geralmente vedada se houver incompatibilidade de horários, mas o foco da exceção constitucional é a dupla acumulação pública.",
+    "tags": ["agentes_publicos", "acumulacao_de_cargos", "constituicao"]
+  },
+  {
+    "id": "CETESB-DA-007",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "direito_administrativo",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "O regime jurídico-administrativo é o conjunto de regras e princípios que regem a atuação da Administração Pública. Ele se baseia em dois pilares fundamentais, que são:",
+    "options": [
+      "Princípio da Legalidade e Princípio da Isonomia.",
+      "Supremacia do Interesse Público sobre o Privado e Indisponibilidade do Interesse Público.",
+      "Princípio da Publicidade e Princípio da Eficiência.",
+      "Princípio da Continuidade do Serviço Público e Princípio da Autotutela."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. Os dois pilares (ou pedras de toque) do regime jurídico-administrativo são a Supremacia do Interesse Público (que confere à Administração prerrogativas de autoridade) e a Indisponibilidade do Interesse Público (que impõe restrições e deveres à Administração, pois o interesse público não é do gestor). A alternativa A é errada pois são princípios expressos, mas não os pilares estruturais do regime. A alternativa C é errada pois são princípios do art. 37. A alternativa D é errada pois são características específicas, não os fundamentos do regime.",
+    "tags": ["regime_juridico_administrativo", "supremacia", "indisponibilidade"]
+  },
+  {
+    "id": "CETESB-DA-008",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "direito_administrativo",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "O princípio da autotutela permite que a Administração Pública reveja seus próprios atos. Com base nesse princípio, a Administração pode:",
+    "options": [
+      "Revogar um ato por conveniência e oportunidade ou anular um ato por ilegalidade, respeitando os direitos adquiridos.",
+      "Anular um ato por conveniência e oportunidade, independentemente de provocação do Poder Judiciário.",
+      "Revogar um ato ilegal que tenha gerado direitos adquiridos a terceiros.",
+      "Delegar ao Poder Judiciário a tarefa de anular seus atos ilegais."
+    ],
+    "correctIndex": 0,
+    "explanation": "A alternativa A está correta. Pela autotutela (Súmulas 346 e 473 do STF), a Administração pode anular seus atos ilegais e revogar os atos inconvenientes ou inoportunos, sempre respeitando os direitos adquiridos e a ampla defesa. A alternativa B é errada pois a anulação é por ilegalidade, não por conveniência. A alternativa C é errada pois a revogação (por conveniência) não pode ser aplicada a atos que geraram direitos adquiridos. A alternativa D é errada pois a autotutela permite que a própria Administração anule seus atos, sem precisar do Judiciário.",
+    "tags": ["principios", "autotutela", "anulacao_revogacao"]
+  },
+  {
+    "id": "CETESB-DA-009",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "direito_administrativo",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Dentre as entidades da Administração Indireta, a Empresa Pública e a Sociedade de Economia Mista possuem características semelhantes. Uma diferença fundamental entre elas é que a Sociedade de Economia Mista:",
+    "options": [
+      "É sempre constituída sob a forma de sociedade anônima (S/A), com capital misto (público e privado).",
+      "Só pode ser constituída sob qualquer forma societária, desde que seu capital seja 100% público.",
+      "Tem personalidade jurídica de direito público, enquanto a empresa pública é de direito privado.",
+      "Não pode explorar atividade econômica, restringindo-se a atividades de fomento."
+    ],
+    "correctIndex": 0,
+    "explanation": "A alternativa A está correta. A Sociedade de Economia Mista (SEM) deve obrigatoriamente ser constituída como Sociedade Anônima (S/A), e seu capital é misto (majoritariamente público, mas com ações nas mãos de particulares). A alternativa B é errada pois descreve a Empresa Pública (qualquer forma jurídica e capital 100% público). A alternativa C é errada pois ambas são pessoas jurídicas de direito privado. A alternativa D é errada pois ambas podem explorar atividade econômica ou prestar serviços públicos.",
+    "tags": ["administracao_indireta", "empresa_publica", "sociedade_de_economia_mista"]
+  },
+  {
+    "id": "CETESB-DA-010",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "direito_administrativo",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Os agentes públicos podem ocupar cargos, empregos ou exercer funções públicas. Quando um agente é contratado para uma função temporária de excepcional interesse público (como um médico para atuar em uma campanha de vacinação), sem a realização de concurso público, ele ocupa um:",
+    "options": [
+      "Cargo público efetivo.",
+      "Cargo em comissão.",
+      "Emprego público celetista.",
+      "Contrato administrativo temporário (função pública temporária)."
+    ],
+    "correctIndex": 3,
+    "explanation": "A alternativa D está correta. A Constituição (Art. 37, IX) prevê a contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público, dispensando concurso (embora exija processo seletivo simplificado em alguns casos). A alternativa A é errada pois cargos efetivos exigem concurso e são de caráter permanente. A alternativa B é errada pois cargos em comissão são de livre nomeação e exoneração para funções de direção. A alternativa C é errada pois empregos públicos celetistas (nas empresas públicas e SEMs) também exigem concurso.",
+    "tags": ["agentes_publicos", "funcao_publica", "contratacao_temporaria"]
+  }
+]

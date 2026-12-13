@@ -1,0 +1,172 @@
+[
+  {
+    "id": "CETESB-ETI-001",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "etica_no_servico_publico",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "A ética no serviço público baseia-se em um conjunto de valores e princípios que orientam a conduta do agente público. A principal diferença entre a ética e a moral é que a ética:",
+    "options": [
+      "É um conjunto de regras impostas por lei, enquanto a moral é opcional.",
+      "É a reflexão teórica e crítica sobre os costumes e valores morais, enquanto a moral é a prática cotidiana e os costumes de um grupo.",
+      "É imutável ao longo do tempo, enquanto a moral muda conforme a moda.",
+      "Aplica-se apenas aos agentes públicos, enquanto a moral aplica-se aos cidadãos comuns."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A moral é o conjunto de costumes, normas e valores práticos de uma sociedade (o que se faz). A ética é a filosofia que estuda, questiona e fundamenta esses valores (o porquê do que se faz). A alternativa A é errada pois a ética não é imposta por lei, ela é refletida. A alternativa C é errada pois ambas são mutáveis e históricas. A alternativa D é errada pois a ética e a moral aplicam-se a todos os seres humanos.",
+    "tags": ["etica", "moral", "filosofia"]
+  },
+  {
+    "id": "CETESB-ETI-002",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "etica_no_servico_publico",
+    "difficulty": "easy",
+    "style": "concurso_fcc",
+    "statement": "O Código de Ética do Servidor Público Federal (Decreto nº 1.171/1994) estabelece que a moralidade da Administração Pública não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o bem comum. Nesse contexto, a cortesia, a urbanidade e a presteza no atendimento ao cidadão são consideradas:",
+    "options": [
+      "Virtudes opcionais, que dependem do humor do servidor.",
+      "Deveres do servidor, pois o atendimento de qualidade é parte da função pública.",
+      "Formas de obter vantagens pessoais no ambiente de trabalho.",
+      "Atitudes que devem ser aplicadas apenas a superiores hierárquicos."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A cortesia e a presteza no atendimento são deveres éticos e funcionais do servidor público, previstos nos códigos de ética, pois o cidadão é o destinatário final do serviço. A alternativa A é errada pois não são opcionais. A alternativa C é errada pois a ética pública veda a obtenção de vantagens pessoais. A alternativa D é errada pois o respeito e a cortesia devem ser dispensados a todos os cidadãos e colegas.",
+    "tags": ["codigo_de_etica", "deveres", "atendimento"]
+  },
+  {
+    "id": "CETESB-ETI-003",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "etica_no_servico_publico",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Um técnico administrativo da CETESB foi convidado por uma empresa fornecedora de equipamentos a receber um 'presente de agradecimento' (um smartphone de última geração) por ter agilizado a análise de um contrato. De acordo com as normas de ética no serviço público, o servidor deve:",
+    "options": [
+      "Aceitar o presente, pois é uma cortesia comercial comum no setor privado.",
+      "Recusar o presente, pois a aceitação de vantagens de fornecedores configura conflito de interesses e pode comprometer a imparcialidade.",
+      "Aceitar o presente, desde que o compartilhe com toda a equipe.",
+      "Recusar o presente apenas se ele custar mais de R$ 1.000,00."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A ética pública veda o recebimento de presentes, vantagens ou favores de pessoas físicas ou jurídicas que tenham interesse em decisões do servidor (conflito de interesses). A alternativa A é errada pois a lógica do setor público é diferente da iniciativa privada. A alternativa C é errada pois o benefício continua sendo indevido. A alternativa D é errada pois não há um 'valor de corte' para presentes de fornecedores; a vedação é pela origem e intenção.",
+    "tags": ["conflito_de_interesses", "presentes", "imparcialidade"]
+  },
+  {
+    "id": "CETESB-ETI-004",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "etica_no_servico_publico",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Sobre a Comissão de Ética, prevista no Código de Ética do Servidor Público (Decreto 1.171/94), é correto afirmar que ela tem como atribuição:",
+    "options": [
+      "Aplicar penas de demissão e cassação de aposentadoria aos servidores que cometerem desvios éticos.",
+      "Julgar processos administrativos disciplinares, substituindo as comissões de inquérito.",
+      "Orientar e aconselhar sobre a ética profissional do servidor, podendo aplicar a pena de censura.",
+      "Legislar sobre novas regras de conduta para todos os órgãos públicos federais."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A Comissão de Ética atua de forma educativa e preventiva, orientando os servidores, e pode aplicar a pena de censura (advertência ética) em caso de desvios. A alternativa A é errada pois demissão é pena aplicada em Processo Administrativo Disciplinar (PAD), não pela Comissão de Ética. A alternativa B é errada pois a Comissão de Ética não julga PADs. A alternativa D é errada pois a Comissão não tem poder legislativo, apenas normativo/consultivo no âmbito de sua competência.",
+    "tags": ["comissao_de_etica", "censura", "decreto_1171"]
+  },
+  {
+    "id": "CETESB-ETI-005",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "etica_no_servico_publico",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "A vedação ao nepotismo é um dos desdobramentos do princípio da impessoalidade na Administração Pública. Configura-se nepotismo quando um gestor público nomeia para um cargo em comissão:",
+    "options": [
+      "Um servidor de carreira aprovado em concurso público.",
+      "Um cônjuge ou parente até o terceiro grau, em linha reta ou colateral, para favorecer o familiar.",
+      "Um profissional estrangeiro de alta qualificação técnica.",
+      "Um funcionário de outra empresa pública, por meio de cessão de mão de obra."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O nepotismo ocorre quando há favorecimento de parentes (cônjuges, companheiros e parentes até o 3º grau) para cargos de confiança, ferindo a impessoalidade e a moralidade. A alternativa A é errada pois concurso público é o meio legítimo de entrada. A alternativa C é errada pois não configura nepotismo. A alternativa D é errada pois a cessão de mão de obra segue regras próprias de cooperação entre entes, não sendo nepotismo.",
+    "tags": ["nepotismo", "impessoalidade", "moralidade"]
+  },
+  {
+    "id": "CETESB-ETI-006",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "etica_no_servico_publico",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "O servidor público que, no exercício de suas funções, utiliza informações privilegiadas obtidas no ambiente de trabalho (como dados sigilosos de uma licitação) para auferir vantagem pessoal ou para favorecer terceiros, comete uma violação ética grave que atenta contra o princípio da:",
+    "options": [
+      "Publicidade",
+      "Moralidade e Impessoalidade",
+      "Eficiência",
+      "Hierarquia"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O uso de informações privilegiadas para benefício próprio fere a Moralidade (pois é antiético) e a Impessoalidade (pois o servidor não está tratando todos de forma igual, mas favorecendo a si ou a terceiros). A alternativa A é errada pois a publicidade, nesse caso, é exceção (sigilo da licitação), o erro não é a falta de publicidade. A alternativa C é errada pois o ato pode ser eficiente operacionalmente, mas é corrupto. A alternativa D é errada pois não é uma questão de hierarquia, mas de conduta.",
+    "tags": ["informacao_privilegiada", "moralidade", "improbidade"]
+  },
+  {
+    "id": "CETESB-ETI-007",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "etica_no_servico_publico",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Em relação à transparência e ao dever de prestar contas, o Código de Ética do Servidor Público estabelece que o servidor deve, EXCETO:",
+    "options": [
+      "Ser cortês e disponibilizar informações ao público em geral.",
+      "Representar contra a Administração quando tiver conhecimento de atos que contrariem a moralidade.",
+      "Utilizar de artifícios para procrastinar ou dificultar o exercício regular de direito por parte do cidadão.",
+      "Desempenhar com zelo e presteza as funções que lhe forem confiadas."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta (por ser a resposta a ser assinalada como EXCETO). O Código de Ética veda expressamente o uso de artifícios para procrastinar (atrasar) ou dificultar o exercício regular de direito do cidadão. As alternativas A, B e D são erradas como resposta, pois todas descrevem deveres éticos do servidor (cortesia, representação contra ilegalidades e zelo).",
+    "tags": ["transparencia", "deveres", "codigo_de_etica"]
+  },
+  {
+    "id": "CETESB-ETI-008",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "etica_no_servico_publico",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "A responsabilidade ética do servidor público é institucional, ou seja, ele responde por seus atos não apenas perante sua consciência, mas perante a sociedade. Quando um servidor público presenciar um ato de corrupção ou desvio de conduta de um colega, a atitude eticamente correta e prevista nas normas é:",
+    "options": [
+      "Ignorar o fato, para não criar inimizades e evitar conflitos no ambiente de trabalho.",
+      "Resolver o problema internamente, sem registrar nada, para preservar a imagem do órgão.",
+      "Comunicar o fato à autoridade competente ou à Comissão de Ética, utilizando os canais formais de denúncia.",
+      "Fazer um boletim de ocorrência na polícia civil, exclusivamente, sem comunicar ao órgão."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. O servidor tem o dever de representar e comunicar irregularidades aos seus superiores ou às autoridades competentes (como a Comissão de Ética ou Corregedoria). A alternativa A é errada pois a omissão também é uma falha ética. A alternativa B é errada pois a resolução interna sem registro não corrige o dano e pode configurar conivência. A alternativa D é errada pois o correto é acionar os canais internos do órgão (e, se crime, a polícia também, mas a comunicação interna é obrigatória).",
+    "tags": ["denuncia", "comissao_de_etica", "responsabilidade"]
+  },
+  {
+    "id": "CETESB-ETI-009",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "etica_no_servico_publico",
+    "difficulty": "easy",
+    "style": "concurso_fcc",
+    "statement": "São valores fundamentais que devem nortear a conduta do servidor público no exercício de suas funções, EXCETO:",
+    "options": [
+      "Honestidade e integridade.",
+      "Impessoalidade e justiça.",
+      "Competitividade desleal e busca pelo lucro pessoal.",
+      "Respeito à diversidade e ao cidadão."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta (por ser a resposta a ser assinalada como EXCETO). A competitividade desleal e a busca pelo lucro pessoal ferem frontalmente a ética pública, que visa ao bem comum e à impessoalidade. As alternativas A, B e D são erradas como resposta pois listam valores corretos e esperados no serviço público.",
+    "tags": ["valores", "etica_publica", "conduta"]
+  },
+  {
+    "id": "CETESB-ETI-010",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "etica_no_servico_publico",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "A Lei de Conflito de Interesses (Lei nº 12.813/2013) aplica-se aos agentes públicos e tem como objetivo evitar situações em que o interesse privado do agente possa influenciar ou parecer influenciar o interesse público. Uma situação típica de conflito de interesses é:",
+    "options": [
+      "Um servidor que exerce suas funções usando o crachá de identificação.",
+      "Um servidor que presta consultoria a uma empresa privada que é fornecedora do órgão em que trabalha.",
+      "Um servidor que faz curso de pós-graduação fora do horário de expediente.",
+      "Um servidor que participa de reuniões de conselho profissional sem remuneração."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. Prestar consultoria (exercer atividade privada) para uma empresa que tem relações comerciais com o órgão público onde o servidor atua configura conflito de interesses, pois há risco de favorecimento. A alternativa A é errada pois é uma norma de identificação. A alternativa C é errada pois não há conflito direto. A alternativa D é errada pois participação em conselhos sem remuneração é permitida e não gera conflito.",
+    "tags": ["conflito_de_interesses", "lei_12813", "consultoria"]
+  }
+]

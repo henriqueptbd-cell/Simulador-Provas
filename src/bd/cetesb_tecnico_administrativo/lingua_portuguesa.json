@@ -1,0 +1,172 @@
+[
+  {
+    "id": "CETESB-PT-001",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "lingua_portuguesa",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Considere a frase: 'O gerente entregou o relatório à diretora, que solicitou as alterações.' Assinale a alternativa que justifica corretamente o uso do acento indicativo de crase.",
+    "options": [
+      "O acento é obrigatório antes de 'diretora' porque a palavra é um substantivo próprio.",
+      "O acento é facultativo antes de nomes femininos, independentemente da regência do verbo.",
+      "O acento ocorre porque o verbo 'entregar' exige a preposição 'a' e o substantivo 'diretora' admite o artigo feminino 'a'.",
+      "O acento é usado para diferenciar a preposição 'a' do artigo 'a' apenas em expressões de tempo."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A crase é a fusão da preposição 'a' (exigida pelo verbo entregar) com o artigo definido feminino 'a' (que antecede o substantivo diretora). A alternativa A é errada pois nomes próprios femininos podem ou não admitir artigo. A alternativa B é errada pois a crase não é facultativa em todos os nomes femininos, depende da regência. A alternativa D é errada pois a explicação está incompleta e não se aplica ao contexto.",
+    "tags": ["crase", "regência", "sintaxe"]
+  },
+  {
+    "id": "CETESB-PT-002",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "lingua_portuguesa",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Assinale a alternativa em que a concordância verbal está correta, de acordo com a norma-padrão da língua portuguesa.",
+    "options": [
+      "Fazem dez anos que a empresa adotou o novo sistema de gestão.",
+      "Houveram muitas falhas no processo de auditoria interna.",
+      "Existe, atualmente, várias propostas para a reforma administrativa.",
+      "Faz dez anos que a empresa adotou o novo sistema de gestão."
+    ],
+    "correctIndex": 3,
+    "explanation": "A alternativa D está correta. O verbo 'fazer' indicando tempo decorrido é impessoal e deve ficar na 3ª pessoa do singular. A alternativa A é errada pois flexiona o verbo 'fazer' incorretamente. A alternativa B é errada pois o verbo 'haver' no sentido de existir é impessoal (deveria ser 'Houve'). A alternativa C é errada pois o verbo 'existir' é pessoal e deve concordar com o sujeito 'várias propostas' (deveria ser 'Existem').",
+    "tags": ["concordancia_verbal", "verbos_impessoais", "norma_padrao"]
+  },
+  {
+    "id": "CETESB-PT-003",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "lingua_portuguesa",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Leia o trecho: 'O servidor público, ao exercer suas funções, deve pautar sua conduta pela ética e pela transparência, pois a sociedade exige não apenas eficiência, mas também integridade.'\n\nA relação lógica estabelecida pelo conectivo 'pois' no período é de:",
+    "options": [
+      "Conclusão, indicando que a transparência é o resultado da eficiência.",
+      "Explicação ou causa, justificando a necessidade de o servidor pautar sua conduta pela ética.",
+      "Concessão, apresentando uma ideia contrária à exigência da sociedade.",
+      "Alternância, propondo uma escolha entre eficiência e integridade."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O conectivo 'pois' introduz uma oração que explica ou justifica a afirmação anterior (a necessidade de conduta ética). A alternativa A é errada pois 'pois' antes do verbo tem valor explicativo/causal, não conclusivo. A alternativa C é errada pois concessão seria 'embora' ou 'ainda que'. A alternativa D é errada pois alternância seria 'ou'.",
+    "tags": ["conectivos", "interpretacao", "coesao"]
+  },
+  {
+    "id": "CETESB-PT-004",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "lingua_portuguesa",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Assinale a alternativa em que o uso da vírgula está de acordo com a norma-padrão da língua portuguesa.",
+    "options": [
+      "O técnico administrativo, que trabalha no setor de compras foi promovido.",
+      "A empresa pública, precisa de servidores qualificados para atender à população.",
+      "O relatório de gestão, foi entregue ao diretor na última sexta-feira.",
+      "O técnico administrativo, que trabalha no setor de compras, foi promovido."
+    ],
+    "correctIndex": 3,
+    "explanation": "A alternativa D está correta. A oração 'que trabalha no setor de compras' é explicativa (pois está entre vírgulas), isolando corretamente o aposto. A alternativa A é errada pois há uma vírgula isolada sem par. A alternativa B é errada pois não se separa o sujeito do predicado por vírgula. A alternativa C é errada pois a vírgula está separando o sujeito (O relatório de gestão) do predicado (foi entregue).",
+    "tags": ["pontuacao", "virgula", "sintaxe"]
+  },
+  {
+    "id": "CETESB-PT-005",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "lingua_portuguesa",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Considerando a regência dos verbos, assinale a alternativa que preenche corretamente as lacunas da frase: 'O novo funcionário assistiu ____ palestra sobre sustentabilidade e depois visou ____ documento para assinar.'",
+    "options": [
+      "a / o",
+      "à / o",
+      "a / ao",
+      "à / ao"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O verbo 'assistir' no sentido de 'presenciar' exige a preposição 'a' (assistir à palestra - com crase). O verbo 'visar' no sentido de 'rubricar' ou 'dar visto' é transitivo direto, não exigindo preposição (visou o documento). A alternativa A é errada pois falta a crase. A alternativa C é errada pois coloca preposição no verbo visar. A alternativa D é errada pois erra a regência de ambos os verbos.",
+    "tags": ["regencia_verbal", "crase", "verbos"]
+  },
+  {
+    "id": "CETESB-PT-006",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "lingua_portuguesa",
+    "difficulty": "easy",
+    "style": "concurso_fcc",
+    "statement": "Na frase 'A cidade acordou preguiçosa, com o sol beijando os telhados', há a presença de qual figura de linguagem?",
+    "options": [
+      "Metonímia, pois há a substituição do todo pela parte.",
+      "Hipérbole, pois há um exagero intencional na descrição.",
+      "Personificação (prosopopeia), pois são atribuídas ações humanas a seres inanimados.",
+      "Eufemismo, pois suaviza uma ideia desagradável."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A personificação (ou prosopopeia) ocorre ao atribuir características ou ações humanas (acordar, beijar) a seres inanimados (cidade, sol). A alternativa A é errada pois não há troca de termos. A alternativa B é errada pois não há exagero. A alternativa D é errada pois não há suavização de termos.",
+    "tags": ["figuras_de_linguagem", "personificacao", "literatura"]
+  },
+  {
+    "id": "CETESB-PT-007",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "lingua_portuguesa",
+    "difficulty": "easy",
+    "style": "concurso_fcc",
+    "statement": "Assinale a alternativa em que todas as palavras estão grafadas corretamente, de acordo com a ortografia oficial da língua portuguesa.",
+    "options": [
+      "Excessão, previlégio, analisar.",
+      "Exceção, privilégio, analisar.",
+      "Exceção, privilégio, analizar.",
+      "Excessão, privilégio, analisar."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A grafia correta é 'exceção' (com ç), 'privilégio' (com i no meio) e 'analisar' (com s). A alternativa A é errada pois 'excessão' e 'previlégio' estão incorretas. A alternativa C é errada pois 'analizar' com z está incorreto. A alternativa D é errada pois 'excessão' está incorreta.",
+    "tags": ["ortografia", "acentuacao", "gramatica"]
+  },
+  {
+    "id": "CETESB-PT-008",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "lingua_portuguesa",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "No período 'É fundamental que os gestores públicos compreendam a importância da transparência', a oração destacada classifica-se como:",
+    "options": [
+      "Oração subordinada substantiva objetiva direta.",
+      "Oração subordinada adjetiva restritiva.",
+      "Oração subordinada substantiva subjetiva.",
+      "Oração coordenada sindética explicativa."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A oração 'que os gestores públicos compreendam...' exerce a função de sujeito da oração principal (É fundamental ISSO). Portanto, é uma subordinada substantiva subjetiva. A alternativa A é errada pois não completa o sentido de um verbo transitivo direto. A alternativa B é errada pois não caracteriza um substantivo. A alternativa D é errada pois não é coordenada.",
+    "tags": ["morfossintaxe", "oracoes_subordinadas", "sintaxe"]
+  },
+  {
+    "id": "CETESB-PT-009",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "lingua_portuguesa",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Considere as frases abaixo sobre a reescrita de um trecho de um edital:\nI. 'O candidato deverá entregar os documentos' -> 'Os documentos deverão ser entregues pelo candidato'.\nII. 'A empresa realizou a contratação' -> 'A contratação foi realizada pela empresa'.\nIII. 'O servidor analisou o processo' -> 'O processo foi analisado pelo servidor'.\n\nA reescrita que mantém o sentido original e a correção gramatical, transformando a voz ativa em passiva analítica, ocorre em:",
+    "options": [
+      "I, apenas.",
+      "I, II e III.",
+      "II e III, apenas.",
+      "I e III, apenas."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. Todas as reescritas (I, II e III) transformaram corretamente a voz ativa em passiva analítica (verbo 'ser' + particípio), mantendo o tempo verbal e o sentido original. A alternativa A é errada pois ignora as outras duas. A alternativa C é errada pois ignora a I. A alternativa D é errada pois ignora a II.",
+    "tags": ["vozes_do_verbo", "reescrita", "equivalencia"]
+  },
+  {
+    "id": "CETESB-PT-010",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "lingua_portuguesa",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Analise as afirmações sobre a concordância nominal na frase: 'Seguem anexas as planilhas solicitadas pelo diretor.'\nI. O adjetivo 'anexas' concorda em gênero e número com o substantivo 'planilhas'.\nII. O termo 'solicitadas' é um particípio que concorda com o substantivo 'planilhas'.\nIII. A frase poderia ser reescrita como 'Segue anexo as planilhas solicitadas', sem prejuízo à norma-padrão.\n\nEstá correto o que se afirma em:",
+    "options": [
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correctIndex": 0,
+    "explanation": "A alternativa A está correta. I é verdadeira, pois 'anexas' é adjetivo e concorda com 'planilhas'. II é verdadeira, pois 'solicitadas' é particípio adjetivo e também concorda com o substantivo. III é falsa, pois a norma-padrão exige a concordância de 'anexo' com o substantivo (seria 'Seguem anexas as planilhas' ou 'Segue anexa a planilha').",
+    "tags": ["concordancia_nominal", "particípio", "norma_padrao"]
+  }
+]

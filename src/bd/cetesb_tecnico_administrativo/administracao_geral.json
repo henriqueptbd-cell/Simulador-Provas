@@ -1,0 +1,172 @@
+[
+  {
+    "id": "CETESB-AG-001",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_geral",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "As funções administrativas, também conhecidas como processo organizacional, são fundamentais para o funcionamento das empresas e órgãos públicos. A função que consiste em distribuir as tarefas, alocar os recursos e definir a estrutura hierárquica para que o planejado possa ser executado é denominada:",
+    "options": [
+      "Planejamento",
+      "Organização",
+      "Direção",
+      "Controle"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A função 'Organização' (ou Organizar) é o ato de estruturar a empresa, dividir o trabalho, alocar recursos e definir autoridades para executar o que foi planejado. A alternativa A é errada pois o Planejamento define os objetivos e metas futuras. A alternativa C é errada pois a Direção foca na liderança e motivação das pessoas para executar as tarefas. A alternativa D é errada pois o Controle monitora e avalia se os resultados estão de acordo com o planejado.",
+    "tags": ["teoria_geral", "funcoes_administrativas", "podc"]
+  },
+  {
+    "id": "CETESB-AG-002",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_geral",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Na formulação da estratégia organizacional, Henry Mintzberg propôs os '5 P's da Estratégia' para explicar as diferentes visões de um mesmo conceito. Quando a estratégia é vista como uma manobra específica para enganar, dissuadir ou vencer um concorrente, ela é classificada como:",
+    "options": [
+      "Plano (Plan)",
+      "Padrão (Pattern)",
+      "Posição (Position)",
+      "Pretexto / Manobra (Ploy)"
+    ],
+    "correctIndex": 3,
+    "explanation": "A alternativa D está correta. O 'Ploy' (Pretexto ou Manobra) é uma estratégia específica e de curto prazo, uma 'jogada' para enganar ou superar um oponente. A alternativa A é errada pois 'Plan' é um curso de ação conscientemente pretendido, guia para o futuro. A alternativa B é errada pois 'Pattern' (Padrão) refere-se a um comportamento consistente ao longo do tempo, mesmo que não tenha sido planejado. A alternativa C é errada pois 'Position' é a localização da organização no seu ambiente competitivo (nicho de mercado).",
+    "tags": ["gestao_estrategica", "5ps", "mintzberg"]
+  },
+  {
+    "id": "CETESB-AG-003",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_geral",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Na Gestão de Pessoas, o processo de agregar talentos à organização divide-se em recrutamento e seleção. O recrutamento externo, que busca candidatos fora da empresa, traz como principal vantagem:",
+    "options": [
+      "A renovação do quadro funcional e a entrada de novas ideias e experiências na organização.",
+      "O aumento da motivação dos funcionários atuais, que veem chances de promoção.",
+      "A redução imediata dos custos com treinamento, pois os novos funcionários já conhecem a cultura da empresa.",
+      "A garantia de que o novo funcionário se adaptará rapidamente à cultura organizacional existente."
+    ],
+    "correctIndex": 0,
+    "explanation": "A alternativa A está correta. O recrutamento externo traz 'sangue novo', novas perspectivas, ideias e habilidades para a organização. A alternativa B é errada pois este é um benefício do recrutamento interno (promoções). A alternativa C é errada pois o funcionário externo não conhece a cultura nem os processos, exigindo maior custo inicial de treinamento. A alternativa D é errada pois a adaptação à cultura costuma ser mais lenta para quem vem de fora.",
+    "tags": ["gestao_de_pessoas", "recrutamento", "selecao"]
+  },
+  {
+    "id": "CETESB-AG-004",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_geral",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Dentro do Comportamento Organizacional, a Cultura Organizacional e o Clima Organizacional são conceitos distintos. Enquanto a Cultura é profunda, enraizada e formada por crenças e valores inegociáveis, o Clima Organizacional:",
+    "options": [
+      "Refere-se exclusivamente ao espaço físico da empresa e às condições de iluminação.",
+      "É uma percepção temporária e superficial compartilhada pelos funcionários sobre o ambiente de trabalho em um dado momento.",
+      "Determina a missão e a visão da empresa a longo prazo.",
+      "Não pode ser medido ou avaliado por pesquisas internas, pois é subjetivo."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O Clima Organizacional é a percepção que os colaboradores têm do ambiente de trabalho em um determinado momento (pode ser bom, ruim, tenso). É mais superficial e mutável do que a cultura. A alternativa A é errada pois clima vai além do espaço físico, envolvendo relações e satisfação. A alternativa C é errada pois missão e visão são definidas no planejamento estratégico. A alternativa D é errada pois o clima pode e deve ser medido por pesquisas de clima organizacional.",
+    "tags": ["comportamento_organizacional", "cultura", "clima"]
+  },
+  {
+    "id": "CETESB-AG-005",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_geral",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "A Teoria da Burocracia, proposta por Max Weber, é uma das abordagens clássicas da Administração e influencia até hoje a estrutura de órgãos públicos. Uma das características centrais dessa teoria é o:",
+    "options": [
+      "Foco nas relações humanas e no bem-estar psicológico do trabalhador.",
+      "Uso da impessoalidade nas relações, com regras e regulamentos escritos e hierarquia formal.",
+      "Estímulo à criatividade e à flexibilidade nas tomadas de decisão.",
+      "Enfoque na eficiência mecânica e no estudo de tempos e movimentos (Taylorismo)."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A burocracia weberiana caracteriza-se pela divisão do trabalho, hierarquia de autoridade, regras escritas, impessoalidade nas relações e meritocracia. A alternativa A é errada pois descreve a Teoria das Relações Humanas. A alternativa C é errada pois a burocracia foca em rigidez e padronização, não em flexibilidade. A alternativa D é errada pois descreve a Administração Científica de Taylor, que é diferente da Burocracia de Weber.",
+    "tags": ["teoria_geral", "burocracia", "weber"]
+  },
+  {
+    "id": "CETESB-AG-006",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_geral",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "A Qualidade de Vida no Trabalho (QVT) é um tema central na Gestão de Pessoas moderna. Um programa de QVT bem estruturado busca:",
+    "options": [
+      "Apenas o cumprimento das normas de segurança do trabalho exigidas por lei.",
+      "A substituição total dos salários por benefícios não financeiros.",
+      "A conciliação entre a produtividade da empresa e o bem-estar físico, psicológico e social dos trabalhadores.",
+      "O aumento da jornada de trabalho para compensar os investimentos em bem-estar."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A QVT busca o equilíbrio: melhorar a satisfação e o bem-estar do funcionário (físico, mental e social) sem perder de vista a produtividade e os resultados da organização. A alternativa A é errada pois a QVT vai além da segurança legal, envolvendo motivação e relações. A alternativa B é errada pois os benefícios não substituem o salário. A alternativa D é errada pois o aumento da jornada prejudica a QVT.",
+    "tags": ["gestao_de_pessoas", "qvt", "bem_estar"]
+  },
+  {
+    "id": "CETESB-AG-007",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_geral",
+    "difficulty": "easy",
+    "style": "concurso_fcc",
+    "statement": "No contexto da diversidade nas organizações, a gestão eficaz de uma equipe multigeracional (com veteranos, geração X, millennials e geração Z) requer do gestor a habilidade de:",
+    "options": [
+      "Padronizar o comportamento de todos, eliminando as diferenças para evitar conflitos.",
+      "Contratar apenas pessoas de uma mesma faixa etária para manter a coesão da equipe.",
+      "Reconhecer e valorizar as diferentes perspectivas e experiências, promovendo a inclusão.",
+      "Ignorar as diferenças geracionais, pois o trabalho é o mesmo para todos."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A gestão da diversidade envolve reconhecer, respeitar e tirar proveito das diferenças (sejam de idade, gênero, etc.) para enriquecer a tomada de decisão e inovar, promovendo um ambiente inclusivo. A alternativa A é errada pois eliminar diferenças é uniformizar, o oposto da inclusão. A alternativa B é errada pois fere o princípio da diversidade e é uma prática discriminatória. A alternativa D é errada pois ignorar as diferenças pode gerar conflitos e desmotivação.",
+    "tags": ["comportamento_organizacional", "diversidade", "geracoes"]
+  },
+  {
+    "id": "CETESB-AG-008",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_geral",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Na Gestão Estratégica, as 'Escolas de Planejamento Estratégico' de Mintzberg dividem-se em prescritivas e descritivas. A Escola que trata a formulação de estratégia como um processo analítico formal, baseado em cálculos, planilhas e planejamento rígido, é a Escola:",
+    "options": [
+      "Do Design (ou Concepção)",
+      "Do Planejamento",
+      "Do Aprendizado",
+      "Do Poder"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A Escola do Planejamento é uma escola prescritiva que vê a estratégia como um processo formal, analítico, altamente estruturado e executado por especialistas (planejadores). A alternativa A é errada pois a Escola do Design foca na adequação entre forças e fraquezas internas e ameaças e oportunidades externas (SWOT). A alternativa C é errada pois a Escola do Aprendizado (descritiva) vê a estratégia como um processo emergente e de aprendizado ao longo do tempo. A alternativa D é errada pois a Escola do Poder trata a estratégia como um processo de negociação e influência política.",
+    "tags": ["gestao_estrategica", "escolas", "mintzberg"]
+  },
+  {
+    "id": "CETESB-AG-009",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_geral",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Em Gestão de Pessoas, as ações de Treinamento e Desenvolvimento (T&D) possuem focos diferentes. Um curso focado em ensinar o funcionário a operar um novo software que ele usará imediatamente em seu cargo atual é classificado como:",
+    "options": [
+      "Desenvolvimento, pois visa prepará-lo para o futuro.",
+      "Educação, pois envolve a formação global do indivíduo.",
+      "Treinamento, pois foca na execução de tarefas específicas para o cargo atual.",
+      "Recrutamento interno, pois visa a promoção do funcionário."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. O Treinamento é orientado para o presente, focado no cargo atual, com o objetivo de capacitar o funcionário para executar tarefas específicas com mais eficiência. A alternativa A é errada pois o Desenvolvimento foca no futuro, em carreiras de longo prazo. A alternativa B é errada pois Educação é um conceito mais amplo de formação pessoal e profissional. A alternativa D é errada pois recrutamento é o processo de atração de candidatos, não de capacitação.",
+    "tags": ["gestao_de_pessoas", "treinamento", "desenvolvimento"]
+  },
+  {
+    "id": "CETESB-AG-010",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_geral",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "No Comportamento Organizacional, o estudo da Percepção e Tomada de Decisão revela que as pessoas interpretam a realidade de maneiras diferentes. Um gestor que julga o desempenho de um funcionário com base na primeira impressão que teve dele, ignorando os resultados e avaliações recentes, está cometendo o erro de percepção conhecido como:",
+    "options": [
+      "Efeito Halo",
+      "Efeito de Primeira Impressão (ou Primazia)",
+      "Projeção",
+      "Estereótipo"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O Efeito de Primeira Impressão (ou Primazia) ocorre quando a primeira informação recebida sobre alguém exerce uma influência desproporcional sobre as avaliações futuras. A alternativa A é errada pois o Efeito Halo é julgar uma pessoa com base em uma única característica marcante (ex: achar que alguém é inteligente só porque é bonito). A alternativa C é errada pois Projeção é atribuir os próprios sentimentos/defeitos aos outros. A alternativa D é errada pois Estereótipo é generalizar um grupo (ex: 'todo idoso é esquecido').",
+    "tags": ["comportamento_organizacional", "percepcao", "tomada_de_decisao"]
+  }
+]

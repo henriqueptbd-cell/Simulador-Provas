@@ -1,0 +1,172 @@
+[
+  {
+    "id": "CETESB-MAT-001",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "matematica_e_raciocinio_logico",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Considere a sequência numérica: 2, 5, 10, 17, 26, ... Mantendo-se o mesmo padrão lógico de formação, o próximo termo dessa sequência será:",
+    "options": [
+      "35",
+      "37",
+      "39",
+      "41"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A sequência segue a soma de números ímpares consecutivos: 2 (+3) = 5; 5 (+5) = 10; 10 (+7) = 17; 17 (+9) = 26. O próximo número ímpar a ser somado é 11, logo 26 + 11 = 37. A alternativa A é errada pois somaria 9 novamente. A alternativa C é errada pois somaria 13. A alternativa D é errada pois somaria 15.",
+    "tags": ["sequencias", "raciocinio_logico", "padroes"]
+  },
+  {
+    "id": "CETESB-MAT-002",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "matematica_e_raciocinio_logico",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Um equipamento de proteção individual sofreu um aumento de 20% em seu preço de fábrica. Pouco tempo depois, devido a uma promoção, a loja concedeu um desconto de 20% sobre o novo preço. Em relação ao preço original de fábrica, o preço final pago pelo cliente:",
+    "options": [
+      "Manteve-se igual.",
+      "Sofreu um aumento de 4%.",
+      "Sofreu um desconto de 4%.",
+      "Sofreu um desconto de 40%."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. Considere o preço inicial como 100. Com o aumento de 20%, o preço vai para 120. O desconto de 20% incide sobre os 120, ou seja, 120 * 0,20 = 24. O preço final é 120 - 24 = 96. Em relação aos 100 iniciais, houve uma perda de 4, ou seja, um desconto de 4%. A alternativa A é errada pois os percentuais têm bases diferentes. A alternativa B é errada pois o desconto não gerou aumento. A alternativa D é errada pois os descontos não são somados linearmente.",
+    "tags": ["porcentagem", "aumento_e_desconto", "matematica_basica"]
+  },
+  {
+    "id": "CETESB-MAT-003",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "matematica_e_raciocinio_logico",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Uma equipe de 4 técnicos consegue analisar 1.200 amostras de água em 6 dias de trabalho. Mantendo o mesmo ritmo de trabalho, quantas amostras 6 técnicos conseguirão analisar em 10 dias?",
+    "options": [
+      "2.000 amostras",
+      "2.400 amostras",
+      "3.000 amostras",
+      "3.600 amostras"
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. Trata-se de uma regra de três composta. A quantidade de amostras é diretamente proporcional ao número de técnicos e ao número de dias. Montando a proporção: (1200 / x) = (4 / 6) * (6 / 10). Resolvendo: 1200 / x = 24 / 60 -> 24x = 72000 -> x = 3000. A alternativa A é errada pois considera apenas o aumento de dias. A alternativa B é errada pois não aplica a proporção corretamente. A alternativa D é errada pois calcula de forma linear equivocada.",
+    "tags": ["regra_de_tres_composta", "proporcao", "matematica_basica"]
+  },
+  {
+    "id": "CETESB-MAT-004",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "matematica_e_raciocinio_logico",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Um terreno retangular utilizado para a instalação de um posto de monitoramento tem área total de 120 m². Sabendo-se que o comprimento desse terreno é 7 metros maior do que a sua largura, as dimensões do terreno (largura e comprimento) são, respectivamente:",
+    "options": [
+      "8 m e 15 m",
+      "10 m e 12 m",
+      "6 m e 20 m",
+      "5 m e 24 m"
+    ],
+    "correctIndex": 0,
+    "explanation": "A alternativa A está correta. Se a largura é x, o comprimento é x + 7. A área é x(x + 7) = 120. Desenvolvendo: x² + 7x - 120 = 0. Pela fórmula de Bhaskara ou soma e produto, as raízes são 8 e -15. Como a medida não pode ser negativa, a largura é 8 m e o comprimento é 8 + 7 = 15 m. A alternativa B é errada pois a área seria 120, mas a diferença seria 2. A alternativa C é errada pois a diferença é 14. A alternativa D é errada pois a diferença é 19.",
+    "tags": ["equacao_segundo_grau", "geometria", "problemas"]
+  },
+  {
+    "id": "CETESB-MAT-005",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "matematica_e_raciocinio_logico",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Uma gratificação de R$ 12.000,00 será dividida entre três funcionários do setor administrativo em partes diretamente proporcionais aos seus tempos de serviço na empresa, que são 2, 3 e 5 anos. O funcionário com mais tempo de casa receberá:",
+    "options": [
+      "R$ 2.400,00",
+      "R$ 3.600,00",
+      "R$ 6.000,00",
+      "R$ 7.200,00"
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A soma das partes proporcionais é 2 + 3 + 5 = 10. O valor total (12.000) deve ser dividido por 10, resultando em R$ 1.200 por parte. O funcionário com mais tempo (5 anos) receberá 5 * 1.200 = R$ 6.000,00. A alternativa A é errada pois é o valor do menor tempo. A alternativa B é errada pois é o valor do tempo intermediário. A alternativa D é errada pois aplicou a proporção de forma incorreta.",
+    "tags": ["razao_e_proporcao", "divisao_proporcional", "matematica_basica"]
+  },
+  {
+    "id": "CETESB-MAT-006",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "matematica_e_raciocinio_logico",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Considere a seguinte premissa lógica: 'Se o sistema falha, então o técnico é acionado'. Sabendo-se que em determinado dia o técnico NÃO foi acionado, pode-se concluir logicamente que:",
+    "options": [
+      "O sistema falhou.",
+      "O sistema não falhou.",
+      "O técnico estava de folga.",
+      "O sistema pode ter falhado."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. Trata-se de uma aplicação da regra de inferência chamada Modus Tollens. Se a condicional 'P -> Q' é verdadeira e a consequente 'Q' é falsa (técnico não acionado), então a antecedente 'P' deve ser falsa (sistema não falhou). A alternativa A é errada pois contradiz a lógica. A alternativa C é errada pois insere uma informação que não está na premissa. A alternativa D é errada pois a lógica é determinística nesse caso.",
+    "tags": ["logica_de_argumentacao", "modus_tollens", "raciocinio_logico"]
+  },
+  {
+    "id": "CETESB-MAT-007",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "matematica_e_raciocinio_logico",
+    "difficulty": "easy",
+    "style": "concurso_fcc",
+    "statement": "Três técnicos realizam rondas de inspeção em uma área industrial em intervalos regulares. O primeiro faz a ronda a cada 12 minutos, o segundo a cada 18 minutos e o terceiro a cada 30 minutos. Se todos iniciaram a primeira ronda juntos exatamente às 8h00, a que horas eles iniciarão a próxima ronda simultaneamente?",
+    "options": [
+      "10h00",
+      "11h00",
+      "12h00",
+      "13h00"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O encontro simultâneo ocorre no Mínimo Múltiplo Comum (MMC) dos intervalos. O MMC de 12, 18 e 30 é 180 minutos. Como 180 minutos equivalem a 3 horas, a próxima ronda simultânea será às 8h + 3h = 11h00. A alternativa A é errada pois corresponde a 2 horas. A alternativa C é errada pois corresponde a 4 horas. A alternativa D é errada pois corresponde a 5 horas.",
+    "tags": ["mmc", "problemas", "raciocinio_logico"]
+  },
+  {
+    "id": "CETESB-MAT-008",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "matematica_e_raciocinio_logico",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Um equipamento de laboratório foi adquirido por uma empresa por R$ 5.000,00. Devido a um atraso no pagamento, a empresa aplicou juros simples de 2% ao mês sobre o valor da compra durante 6 meses. O montante final pago pelo equipamento foi de:",
+    "options": [
+      "R$ 5.300,00",
+      "R$ 5.600,00",
+      "R$ 6.000,00",
+      "R$ 6.200,00"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A fórmula dos juros simples é J = C * i * t. Logo, J = 5000 * 0,02 * 6 = R$ 600,00. O montante é o capital mais os juros: M = 5000 + 600 = R$ 5.600,00. A alternativa A é errada pois calcula apenas 1 mês de juros. A alternativa C é errada pois calcula 10% de juros. A alternativa D é errada pois calcula 12% de juros.",
+    "tags": ["juros_simples", "matematica_financeira", "porcentagem"]
+  },
+  {
+    "id": "CETESB-MAT-009",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "matematica_e_raciocinio_logico",
+    "difficulty": "easy",
+    "style": "concurso_fcc",
+    "statement": "Um tanque de armazenamento de efluentes possui capacidade total de 2,5 metros cúbicos (m³). Para saber quantos litros de efluente esse tanque pode armazenar, o técnico deve realizar a conversão de unidades. A capacidade total desse tanque, em litros, é de:",
+    "options": [
+      "250 litros",
+      "2.500 litros",
+      "25.000 litros",
+      "250.000 litros"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A relação entre metros cúbicos e litros é de 1 m³ = 1.000 litros. Portanto, 2,5 m³ * 1.000 = 2.500 litros. A alternativa A é errada pois confunde com centímetros. A alternativa C é errada pois multiplicou por 10.000. A alternativa D é errada pois multiplicou por 100.000.",
+    "tags": ["grandezas_e_medidas", "conversao_de_unidades", "matematica_basica"]
+  },
+  {
+    "id": "CETESB-MAT-010",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "matematica_e_raciocinio_logico",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Durante um processo seletivo interno, um candidato realizou quatro avaliações e obteve as seguintes notas: 7, 8, 6 e 9. Para ser considerado apto a assumir a nova função, a empresa exige que a média aritmética simples das quatro notas seja igual ou superior a 7,5. Com base nessas informações, pode-se afirmar que o candidato:",
+    "options": [
+      "Foi reprovado, pois sua média foi 7,0.",
+      "Foi aprovado, pois sua média foi exatamente 7,5.",
+      "Foi aprovado, pois sua média foi 8,0.",
+      "Foi reprovado, pois sua média foi 7,4."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A média aritmética simples é a soma de todos os valores dividida pela quantidade de valores: (7 + 8 + 6 + 9) / 4 = 30 / 4 = 7,5. Como a exigência era igual ou superior a 7,5, o candidato foi aprovado. A alternativa A é errada pois o cálculo da média está incorreto. A alternativa C é errada pois a média não é 8,0. A alternativa D é errada pois o cálculo da média está incorreto.",
+    "tags": ["tratamento_da_informacao", "media_aritmetica", "estatistica_basica"]
+  }
+]

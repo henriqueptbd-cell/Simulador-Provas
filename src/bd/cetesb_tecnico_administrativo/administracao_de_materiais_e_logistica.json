@@ -1,0 +1,172 @@
+[
+  {
+    "id": "CETESB-AML-001",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_de_materiais_e_logistica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Na gestão de estoques, o nível mínimo de estoque que serve como proteção contra variações inesperadas na demanda ou atrasos nas entregas pelos fornecedores é conhecido como:",
+    "options": [
+      "Estoque máximo",
+      "Estoque de segurança",
+      "Estoque em trânsito",
+      "Estoque sazonal"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O Estoque de Segurança (ou estoque mínimo) é a quantidade reservada para cobrir flutuações não previstas na demanda ou atrasos no tempo de ressuprimento. A alternativa A é errada pois o estoque máximo é o limite superior que a empresa deseja manter. A alternativa C é errada pois estoque em trânsito é o que está a caminho entre fornecedor e empresa. A alternativa D é errada pois o estoque sazonal é formado para atender a demandas específicas em determinadas épocas do ano.",
+    "tags": ["gestao_de_estoques", "estoque_de_seguranca", "conceitos"]
+  },
+  {
+    "id": "CETESB-AML-002",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_de_materiais_e_logistica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "A Curva ABC é uma ferramenta de gestão de estoques baseada no Princípio de Pareto. Os itens classificados como 'Classe A' são aqueles que:",
+    "options": [
+      "Representam o menor valor financeiro e a maior quantidade em estoque.",
+      "Têm pouca importância para o processo produtivo e podem ser comprados com facilidade.",
+      "Representam o maior valor financeiro (alto custo ou alta demanda), exigindo controle rigoroso e atenção da gestão.",
+      "São itens perecíveis e, por isso, devem ser consumidos rapidamente."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. Na Curva ABC, os itens de Classe A são aqueles que, embora representem uma minoria em quantidade (cerca de 20%), concentram a maior parte do valor financeiro (cerca de 80%). Por isso, exigem controle mais rigoroso. A alternativa A é errada pois descreve a Classe C. A alternativa B é errada pois descreve itens de baixa criticidade (Classe C). A alternativa D é errada pois a classificação ABC não se baseia em perecibilidade, mas sim em valor de consumo.",
+    "tags": ["curva_abc", "gestao_de_estoques", "classificacao"]
+  },
+  {
+    "id": "CETESB-AML-003",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_de_materiais_e_logistica",
+    "difficulty": "easy",
+    "style": "concurso_fcc",
+    "statement": "No ambiente de almoxarifado, a sigla SKU (Stock Keeping Unit) é amplamente utilizada. O SKU tem como objetivo:",
+    "options": [
+      "Medir a quantidade total de itens no estoque em metros cúbicos.",
+      "Identificar de forma única e rastreável cada item (produto) e suas variações, facilitando o controle de inventário.",
+      "Calcular o custo médio ponderado de todas as entradas de materiais.",
+      "Definir o tempo máximo de armazenamento de produtos perecíveis."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O SKU é um código alfanumérico único atribuído a cada produto e suas variações (tamanho, cor, modelo) para facilitar a identificação, localização e controle de estoque. A alternativa A é errada pois SKU é um identificador, não uma unidade de medida. A alternativa C é errada pois o custo médio é calculado por métodos contábeis específicos. A alternativa D é errada pois o tempo de armazenamento é uma regra de validade, não a função do SKU.",
+    "tags": ["almoxarifado", "sku", "controle_de_estoque"]
+  },
+  {
+    "id": "CETESB-AML-004",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_de_materiais_e_logistica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Em um almoxarifado que trabalha com produtos perecíveis (como reagentes químicos com validade curta), o método de controle de estoque mais adequado para garantir que os itens mais antigos sejam consumidos primeiro, evitando perdas, é o:",
+    "options": [
+      "UEPS (Último que Entra, Primeiro que Sai).",
+      "PEPS (Primeiro que Entra, Primeiro que Sai).",
+      "Custo Médio Ponderado.",
+      "Método de Depreciação Linear."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O PEPS (ou FIFO) determina que os primeiros materiais que entraram no estoque sejam os primeiros a serem utilizados/saídos. Isso é essencial para produtos com validade (perecíveis). A alternativa A é errada pois o UEPS (LIFO) faria com que os produtos mais novos fossem usados antes, vencendo os antigos. A alternativa C é errada pois é um método de avaliação financeira do estoque, não de fluxo físico. A alternativa D é errada pois é um método contábil para ativos, não para gestão de fluxo de materiais.",
+    "tags": ["controle_de_estoque", "peps", "fifo"]
+  },
+  {
+    "id": "CETESB-AML-005",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_de_materiais_e_logistica",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Na Administração de Compras, o documento gerado internamente por um setor da empresa (como o setor de laboratório), que formaliza a necessidade de aquisição de um determinado material e autoriza o setor de compras a iniciar o processo, é chamado de:",
+    "options": [
+      "Nota Fiscal",
+      "Pedido de Compra",
+      "Requisição de Compra",
+      "Ordem de Pagamento"
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A Requisição de Compra é o documento interno que comunica ao departamento de compras o que deve ser adquirido, por qual setor e quando é necessário. A alternativa A é errada pois a Nota Fiscal é emitida pelo fornecedor (vendedor) na entrega ou venda. A alternativa B é errada pois o Pedido de Compra é o documento formal enviado ao fornecedor já para solicitar o material, com preço e prazo negociados. A alternativa D é errada pois Ordem de Pagamento é para liberar a saída de recursos financeiros.",
+    "tags": ["administracao_de_compras", "requisicao", "processo_de_compra"]
+  },
+  {
+    "id": "CETESB-AML-006",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_de_materiais_e_logistica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Na classificação da Curva ABC, os itens que representam a maior quantidade em estoque (cerca de 50% dos itens), mas que possuem um baixo valor financeiro (cerca de 5% do valor total), são classificados como:",
+    "options": [
+      "Classe A",
+      "Classe B",
+      "Classe C",
+      "Classe Especial"
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. Os itens de Classe C são a maioria em quantidade, mas com baixo valor financeiro. Costumam ter controles mais simples e menos rigorosos. A alternativa A é errada pois a Classe A tem alta relevância financeira. A alternativa B é errada pois a Classe B fica no meio termo (geralmente 30% dos itens e 15% do valor). A alternativa D é errada pois não existe essa classificação padrão na Curva ABC tradicional.",
+    "tags": ["curva_abc", "classificacao", "gestao_de_estoques"]
+  },
+  {
+    "id": "CETESB-AML-007",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_de_materiais_e_logistica",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Sobre as noções básicas de gestão de transportes, o modal que se destaca pelo baixo custo por tonelada/quilômetro e alta capacidade para longas distâncias (ideal para cargas volumosas e de baixo valor agregado, como minérios e grãos), mas que apresenta baixa flexibilidade de rotas, é o modal:",
+    "options": [
+      "Rodoviário",
+      "Aeroviário",
+      "Ferroviário",
+      "Dutoviário"
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. O modal ferroviário é ideal para grandes volumes e longas distâncias, com custo competitivo, mas depende de uma malha fixa (trilhos), tendo baixa flexibilidade. A alternativa A é errada pois o rodoviário tem alta flexibilidade, mas custo mais alto para longas distâncias. A alternativa B é errada pois o aeroviário tem altíssimo custo e é para cargas urgentes/leves. A alternativa D é errada pois o dutoviário é restrito a fluidos (líquidos e gases).",
+    "tags": ["logistica", "modais_de_transporte", "gestao_de_transportes"]
+  },
+  {
+    "id": "CETESB-AML-008",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_de_materiais_e_logistica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Em gestão de estoques, o método que busca a eliminação total dos desperdícios, produzindo ou comprando apenas o necessário, no momento exato em que é necessário, mantendo os níveis de estoque próximos de zero, é conhecido como:",
+    "options": [
+      "Just in Time (JIT)",
+      "Just in Case (JIC)",
+      "MRP (Material Requirements Planning)",
+      "Cross-docking"
+    ],
+    "correctIndex": 0,
+    "explanation": "A alternativa A está correta. O Just in Time (JIT) é uma filosofia de gestão que visa reduzir estoques ao mínimo, com entregas frequentes e no momento exato de uso. A alternativa B é errada pois o Just in Case é a filosofia oposta, de manter altos estoques preventivos por segurança. A alternativa C é errada pois o MRP é um sistema de cálculo de necessidades de materiais, baseado na demanda de produção. A alternativa D é errada pois Cross-docking é uma técnica logística de transbordo rápido, onde a mercadoria não fica estocada, mas não é a filosofia de gestão inteira.",
+    "tags": ["gestao_de_estoques", "just_in_time", "japao"]
+  },
+  {
+    "id": "CETESB-AML-009",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_de_materiais_e_logistica",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "O cálculo do 'Ponto de Pedido' (ou nível de ressuprimento) é fundamental para saber o momento exato de fazer uma nova compra. Para calcular corretamente o ponto de pedido, o gestor precisa conhecer três variáveis, que são:",
+    "options": [
+      "Apenas o preço unitário do material e o valor do frete.",
+      "O volume máximo do caminhão, o tempo de descarga e o valor do estoque.",
+      "A demanda média do item, o tempo de reposição (lead time) do fornecedor e o estoque de segurança.",
+      "A quantidade de fornecedores cadastrados, a moeda de negociação e o prazo de pagamento."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A fórmula clássica do Ponto de Pedido é: (Demanda Média x Tempo de Reposição) + Estoque de Segurança. A alternativa A é errada pois preço e frete não determinam o volume de ressuprimento. A alternativa B é errada pois são variáveis logísticas operacionais, não de estoque. A alternativa D é errada pois são variáveis comerciais/financeiras.",
+    "tags": ["gestao_de_estoques", "ponto_de_pedido", "ressuprimento"]
+  },
+  {
+    "id": "CETESB-AML-010",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_de_materiais_e_logistica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Para garantir a eficiência na movimentação de materiais e reduzir o tempo de separação de pedidos (picking) em um almoxarifado, a localização física dos SKUs deve seguir o critério de:",
+    "options": [
+      "Ordem alfabética rigorosa do nome do produto.",
+      "Agrupamento por cor e tipo de embalagem.",
+      "Frequência de acesso e giro do produto (os mais acessados devem ficar mais próximos da área de saída).",
+      "Data de validade, independentemente do peso ou tamanho."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A localização eficiente baseia-se na Curva ABC e no giro do produto. Itens com alta frequência de saída (Classe A) devem ficar nas posições mais acessíveis e próximas da expedição para agilizar o picking. A alternativa A é errada pois a ordem alfabética não reflete a demanda ou a frequência de uso. A alternativa B é errada pois não é um critério logístico de eficiência. A alternativa D é errada pois embora a validade seja importante, a frequência de acesso é o critério principal para otimizar tempo.",
+    "tags": ["almoxarifado", "localizacao", "picking"]
+  }
+]

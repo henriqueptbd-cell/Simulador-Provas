@@ -1,0 +1,172 @@
+[
+  {
+    "id": "CETESB-INF-001",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "informatica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "No Microsoft Excel 2024, um técnico administrativo precisa calcular a média aritmética simples dos valores presentes nas células A1, A2 e A3. A fórmula correta para realizar essa operação é:",
+    "options": [
+      "=MÉDIA(A1:A3)",
+      "=SOMA(A1:A3)/3",
+      "=MÉDIA(A1;A3)",
+      "=MÉDIAA(A1:A3)"
+    ],
+    "correctIndex": 0,
+    "explanation": "A alternativa A está correta. A função =MÉDIA(A1:A3) calcula corretamente a média aritmética do intervalo de A1 até A3. A alternativa B é errada pois, apesar de funcionar matematicamente se todas as células estiverem preenchidas com números, ela quebra se houver uma célula vazia (a função MÉDIA ignora células vazias, enquanto a divisão por 3 não). A alternativa C é errada pois o ponto e vírgula (;) é usado para separar argumentos individuais, não intervalos contínuos. A alternativa D é errada pois MÉDIAA é usada para incluir textos e valores lógicos no cálculo.",
+    "tags": ["excel", "funcoes", "office_2024"]
+  },
+  {
+    "id": "CETESB-INF-002",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "informatica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Um funcionário da CETESB recebeu um e-mail que parecia ser do banco da empresa, solicitando a atualização urgente da senha em um link fornecido. O e-mail continha o logotipo oficial do banco e um tom alarmante. O funcionário não clicou no link e reportou o caso ao setor de TI. A tentativa de obter dados confidenciais por meio de mensagens fraudulentas que imitam instituições legítimas é uma prática conhecida como:",
+    "options": [
+      "Ransomware",
+      "Engenharia Social (Phishing)",
+      "Backdoor",
+      "Spyware"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O phishing é uma técnica de engenharia social que usa mensagens falsas (e-mails, SMS) que imitam fontes confiáveis para enganar o usuário e roubar dados. A alternativa A é errada pois ransomware é um malware que sequestra e criptografa os dados, exigindo resgate. A alternativa C é errada pois backdoor é uma falha ou porta dos fundos que permite acesso não autorizado a um sistema. A alternativa D é errada pois spyware é um programa espião que monitora as atividades do usuário.",
+    "tags": ["seguranca_da_informacao", "phishing", "engenharia_social"]
+  },
+  {
+    "id": "CETESB-INF-003",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "informatica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "No Microsoft Windows 11, o gerenciamento de arquivos e pastas é feito pelo Explorador de Arquivos. Ao renomear um arquivo de texto, um usuário apagou acidentalmente a extensão '.docx' e salvou. Como consequência direta dessa ação:",
+    "options": [
+      "O arquivo será excluído permanentemente do sistema.",
+      "O arquivo perderá a associação com o aplicativo padrão (Word) e não abrirá automaticamente com um duplo clique.",
+      "O arquivo será convertido automaticamente para o formato de texto simples (.txt).",
+      "O tamanho do arquivo aumentará consideravelmente no disco rígido."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O Windows usa a extensão do arquivo para saber qual programa deve abri-lo. Sem a extensão '.docx', o sistema não saberá que se trata de um arquivo do Word e pedirá para o usuário escolher um aplicativo. A alternativa A é errada pois o arquivo continua lá. A alternativa C é errada pois o arquivo não muda de formato interno apenas pela exclusão do nome. A alternativa D é errada pois o tamanho do arquivo permanece o mesmo.",
+    "tags": ["windows_11", "sistemas_operacionais", "gerenciamento_de_arquivos"]
+  },
+  {
+    "id": "CETESB-INF-004",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "informatica",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Sobre as limitações e o uso responsável de ferramentas de Inteligência Artificial generativa, como o ChatGPT e o Microsoft Copilot, no ambiente de trabalho público, analise as afirmações:\nI. Modelos de linguagem podem 'alucinar', gerando informações que parecem plausíveis, mas são factualmente incorretas, exigindo verificação humana.\nII. É seguro inserir dados sensíveis de contribuintes e empresas (como CPF e dados bancários) nesses modelos, pois as ferramentas garantem o sigilo pela LGPD.\nIII. A qualidade da resposta gerada depende diretamente da qualidade e do contexto fornecidos no comando (prompt).\n\nEstá correto o que se afirma em:",
+    "options": [
+      "I, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "I, II e III."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. I é verdadeira: as alucinações são uma limitação conhecida dos LLMs, exigindo verificação de fatos. III é verdadeira: o conceito de 'garbage in, garbage out' aplica-se perfeitamente, e prompts bem elaborados geram respostas melhores. II é falsa: a maioria das ferramentas públicas de IA pode usar os dados enviados para treinamento (a menos que seja uma versão corporativa fechada), e inserir dados sensíveis viola as diretrizes da própria LGPD.",
+    "tags": ["inteligencia_artificial", "lgpd", "alucinacao"]
+  },
+  {
+    "id": "CETESB-INF-005",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "informatica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "No Microsoft Word 2024, um técnico precisa padronizar a formatação de todos os títulos de um relatório extenso. Em vez de alterar um por um, ele pode utilizar um recurso que aplica um conjunto predefinido de fontes, tamanhos e cores. Esse recurso é denominado:",
+    "options": [
+      "Mala Direta",
+      "Estilos",
+      "Pincel de Formatação",
+      "Controle de Alterações"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. Os 'Estilos' permitem aplicar formatações padronizadas (como Título 1, Título 2) e alterá-las globalmente no documento de uma só vez. A alternativa A é errada pois Mala Direta serve para criar documentos em massa (como etiquetas e cartas). A alternativa C é errada pois o Pincel de Formatação copia a formatação de um texto para outro, mas de forma manual e individual. A alternativa D é errada pois Controle de Alterações serve para registrar revisões no texto.",
+    "tags": ["word", "formatacao", "office_2024"]
+  },
+  {
+    "id": "CETESB-INF-006",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "informatica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "No Microsoft Outlook 2024, ao redigir um e-mail para múltiplos destinatários, é possível ocultar os endereços de e-mail dos destinatários para preservar a privacidade deles. Para isso, os endereços devem ser inseridos no campo:",
+    "options": [
+      "Cc (Com Cópia)",
+      "Cco (Com Cópia Oculta)",
+      "Assunto",
+      "Anexos"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O campo Cco (Bcc em inglês - Blind Carbon Copy) permite enviar o e-mail para várias pessoas sem que os outros destinatários vejam os endereços de e-mail uns dos outros. A alternativa A é errada pois o Cc (Carbon Copy) exibe os destinatários para todos. A alternativa C é errada pois o Assunto é o título da mensagem. A alternativa D é errada pois Anexos são os arquivos enviados.",
+    "tags": ["outlook", "email", "office_2024"]
+  },
+  {
+    "id": "CETESB-INF-007",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "informatica",
+    "difficulty": "easy",
+    "style": "concurso_fcc",
+    "statement": "Sobre os conceitos de armazenamento em nuvem, o Microsoft OneDrive e o Google Drive permitem que os usuários salvem arquivos em servidores remotos e os acessem de qualquer dispositivo com internet. Uma das principais vantagens desse tipo de armazenamento em relação ao disco rígido local (HD) é:",
+    "options": [
+      "A garantia de que os arquivos nunca serão hackeados ou perdidos.",
+      "A possibilidade de acessar os arquivos de diferentes dispositivos e a sincronização automática de versões.",
+      "A eliminação total da necessidade de senhas de acesso e autenticação.",
+      "A obrigatoriedade de se usar o Microsoft Office para visualizar qualquer arquivo."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O armazenamento em nuvem baseia-se na sincronização: o arquivo salvo no computador é enviado para a nuvem e pode ser acessado pelo celular ou por outro computador. A alternativa A é errada pois a segurança na nuvem ainda depende de senhas fortes e não é à prova de falhas. A alternativa C é errada pois as senhas continuam sendo essenciais. A alternativa D é errada pois a nuvem armazena diversos tipos de arquivos, independentemente do software instalado localmente.",
+    "tags": ["onedrive", "google_drive", "armazenamento_em_nuvem"]
+  },
+  {
+    "id": "CETESB-INF-008",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "informatica",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "A Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018) estabelece regras para o tratamento de dados pessoais por empresas e órgãos públicos. Um dos princípios da LGPD exige que a finalidade do tratamento de dados seja informada de forma explícita, sem possibilidades de interpretações genéricas. Esse princípio é conhecido como:",
+    "options": [
+      "Princípio da Segurança",
+      "Princípio da Finalidade",
+      "Princípio da Livre Iniciativa",
+      "Princípio da Transparência Comercial"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O Princípio da Finalidade (Art. 6º, I, da LGPD) determina que o tratamento de dados deve ser realizado para propósitos legítimos, específicos, explícitos e informados ao titular, sem possibilidade de tratamento posterior de forma incompatível. A alternativa A é errada pois a Segurança refere-se ao uso de medidas técnicas para proteger os dados. A alternativa C é errada pois não é um princípio da LGPD. A alternativa D é errada pois a Transparência garante consulta fácil às informações, mas não define a especificidade da finalidade.",
+    "tags": ["lgpd", "protecao_de_dados", "legislacao"]
+  },
+  {
+    "id": "CETESB-INF-009",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "informatica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Um usuário do navegador Google Chrome precisa acessar a internet e nota que, ao lado do endereço de um site bancário, aparece um ícone de cadeado fechado e a sigla 'https'. Isso indica que:",
+    "options": [
+      "O site foi verificado por um antivírus e não possui malwares.",
+      "A comunicação entre o navegador e o site é criptografada, garantindo a confidencialidade dos dados transmitidos.",
+      "O site é uma página oficial do governo, sendo impossível ser uma página falsa.",
+      "O navegador bloqueou todos os cookies e rastreadores da página automaticamente."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O 'https' (HyperText Transfer Protocol Secure) e o cadeado indicam que o tráfego de dados entre o seu computador e o servidor é criptografado por meio de certificados de segurança. A alternativa A é errada pois o cadeado não garante ausência de malwares ou vírus. A alternativa C é errada pois criminosos também podem obter certificados de segurança para sites falsos (phishing). A alternativa D é errada pois o cadeado não tem relação direta com o bloqueio de cookies.",
+    "tags": ["navegadores", "internet", "seguranca"]
+  },
+  {
+    "id": "CETESB-INF-010",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "informatica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Um servidor da CETESB está preparando uma apresentação no Microsoft PowerPoint 2024 para um treinamento. Ele deseja que, ao mudar de um slide para o outro durante a apresentação, um efeito visual (como um esmaecimento ou uma cortina) seja aplicado. Esse recurso do PowerPoint é chamado de:",
+    "options": [
+      "Animação",
+      "Transição",
+      "Design de Slide",
+      "Hiperlink"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A Transição é o efeito visual que ocorre quando se passa de um slide para outro. A alternativa A é errada pois a Animação refere-se ao movimento de objetos (textos, imagens) dentro do mesmo slide. A alternativa C é errada pois o Design determina as cores e o layout da apresentação. A alternativa D é errada pois o Hiperlink é um link que direciona para outro slide, arquivo ou site.",
+    "tags": ["powerpoint", "transicao", "office_2024"]
+  }
+]

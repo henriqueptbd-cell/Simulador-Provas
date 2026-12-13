@@ -1,0 +1,172 @@
+[
+  {
+    "id": "CETESB-AP-001",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_publica",
+    "difficulty": "easy",
+    "style": "concurso_fcc",
+    "statement": "Os princípios básicos da Administração Pública estão expressos no caput do artigo 37 da Constituição Federal de 1988 e servem como alicerce para a atuação dos agentes públicos. São eles, EXCETO:",
+    "options": [
+      "Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência.",
+      "Legalidade, Moralidade, Publicidade, Eficiência e Economicidade.",
+      "Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência (LIMPE).",
+      "Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta (pois é a resposta a ser assinalada como EXCETO). Os princípios expressos na CF/88 são: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência (LIMPE). A 'Economicidade' não está no caput do Art. 37, embora seja um princípio implícito da Administração. As alternativas A, C e D são erradas como resposta porque todas listam corretamente os princípios constitucionais expressos (apenas mudando a ordem de apresentação).",
+    "tags": ["principios", "administracao_publica", "constituicao"]
+  },
+  {
+    "id": "CETESB-AP-002",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_publica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "A gestão pública e a gestão privada possuem convergências (como o uso de ferramentas de planejamento e controle), mas também diferenças fundamentais. A principal diferença em relação à finalidade da gestão pública é que ela:",
+    "options": [
+      "Busca exclusivamente o lucro e a maximização dos resultados financeiros para os acionistas.",
+      "Deve ser focada no interesse público e no bem-estar coletivo, não visando ao lucro.",
+      "Não precisa prestar contas à sociedade, pois é regida por normas internas de sigilo.",
+      "Tem como objetivo principal a competição de mercado e a redução de custos a qualquer preço."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A finalidade da Administração Pública é o interesse público e a prestação de serviços à sociedade (princípio da supremacia do interesse público). A alternativa A é errada pois descreve a finalidade da gestão privada. A alternativa C é errada pois a gestão pública deve obedecer ao princípio da publicidade e prestar contas (accountability). A alternativa D é errada pois a gestão pública não visa à competição de mercado.",
+    "tags": ["gestao_publica_vs_privada", "interesse_publico", "administracao_publica"]
+  },
+  {
+    "id": "CETESB-AP-003",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_publica",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "No âmbito da Gestão Estratégica, as organizações costumam dividir o planejamento em três níveis hierárquicos. O nível responsável por definir a missão, a visão e os objetivos de longo prazo da organização, envolvendo a alta cúpula e lidando com o ambiente externo, é o:",
+    "options": [
+      "Planejamento Operacional",
+      "Planejamento Tático",
+      "Planejamento Estratégico",
+      "Planejamento de Projetos"
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. O Planejamento Estratégico é o nível mais alto, de longo prazo, focado na organização como um todo, definindo missão, visão e diretrizes. A alternativa A é errada pois o Operacional foca em tarefas rotineiras de curto prazo. A alternativa B é errada pois o Tático foca em médio prazo e é voltado para departamentos específicos. A alternativa D é errada pois o planejamento de projetos é uma ferramenta específica, não um nível hierárquico global.",
+    "tags": ["gestao_estrategica", "planejamento", "niveis"]
+  },
+  {
+    "id": "CETESB-AP-004",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_publica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Uma prefeitura decidiu adotar um modelo de gestão em que o foco deixa de ser as funções departamentais (como RH, Compras, Finanças) e passa a ser a entrega de valor ao cidadão por meio de um fluxo contínuo de atividades. Esse modelo, que visa eliminar etapas que não agregam valor, é conhecido como:",
+    "options": [
+      "Gestão por Processos (BPM)",
+      "Gestão por Projetos (PMO)",
+      "Administração por Objetivos (APO)",
+      "Gestão de Contratos"
+    ],
+    "correctIndex": 0,
+    "explanation": "A alternativa A está correta. A Gestão por Processos (Business Process Management - BPM) foca na visão horizontal da organização, mapeando o fluxo de trabalho de ponta a ponta para otimizar a entrega final ao cliente/cidadão, eliminando gargalos. A alternativa B é errada pois projetos são esforços temporários para gerar um produto único, não fluxos contínuos. A alternativa C é errada pois a APO foca em metas e avaliação de desempenho. A alternativa D é errada pois trata de acordos formais com fornecedores, não do fluxo de trabalho em si.",
+    "tags": ["gestao_por_processos", "bpm", "administracao_publica"]
+  },
+  {
+    "id": "CETESB-AP-005",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_publica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "A departamentalização é um critério de agrupamento de atividades dentro de uma organização formal. Quando uma empresa ou órgão público agrupa seus setores com base nos produtos, serviços ou clientes atendidos (por exemplo: Divisão de Água, Divisão de Esgoto e Divisão de Resíduos), está utilizando o critério de departamentalização por:",
+    "options": [
+      "Função",
+      "Território (Localização)",
+      "Clientes",
+      "Resultados (Produtos/Serviços)"
+    ],
+    "correctIndex": 3,
+    "explanation": "A alternativa D está correta. A departamentalização por produtos/serviços (ou por resultados) agrupa as tarefas de acordo com o output final da organização. O exemplo de divisões por água, esgoto e resíduos ilustra essa divisão. A alternativa A é errada pois a departamentalização por função agruparia todos os engenheiros em um setor, todos os contadores em outro, etc. A alternativa B é errada pois dividiria por regiões (ex: Zona Leste, Zona Sul). A alternativa C é errada pois dividiria por perfil de público (ex: Setor de Atendimento a Pessoas Físicas e de Pessoas Jurídicas).",
+    "tags": ["estrutura_organizacional", "departamentalizacao", "teoria_geral"]
+  },
+  {
+    "id": "CETESB-AP-006",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_publica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Sobre a avaliação de desempenho no setor público, uma das ferramentas contemporâneas busca medir não apenas o esforço ou o cumprimento de procedimentos, mas sim o impacto real das ações governamentais na sociedade. Nesse contexto, o indicador que mede os resultados efetivos (o que mudou na vida do cidadão) é chamado de:",
+    "options": [
+      "Indicador de Eficiência",
+      "Indicador de Eficácia",
+      "Indicador de Efetividade",
+      "Indicador de Economicidade"
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A efetividade (impacto) mede se o objetivo final foi alcançado e qual foi a mudança real na sociedade (ex: redução da mortalidade infantil). A alternativa A é errada pois eficiência mede a relação entre custo e produto (fazer mais com menos). A alternativa B é errada pois eficácia mede se a meta quantitativa foi batida (ex: número de vacinas aplicadas), sem avaliar o impacto real. A alternativa D é errada pois economicidade foca apenas na obtenção de recursos pelo menor custo.",
+    "tags": ["avaliacao_de_desempenho", "indicadores", "efetividade"]
+  },
+  {
+    "id": "CETESB-AP-007",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_publica",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "A Evolução das Teorias das Organizações revela diferentes abordagens ao longo do tempo. A Teoria que introduziu o conceito de 'homem social', defendendo que a produtividade é influenciada por fatores psicológicos e sociais, e não apenas por incentivos financeiros, foi a:",
+    "options": [
+      "Administração Científica (Taylor)",
+      "Teoria Clássica (Fayol)",
+      "Teoria das Relações Humanas (Elton Mayo)",
+      "Teoria Burocrática (Weber)"
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A Teoria das Relações Humanas, liderada por Elton Mayo (Experimento de Hawthorne), deslocou o foco da eficiência mecânica para os aspectos humanos, grupos informais e motivação social. A alternativa A é errada pois Taylor focava no 'homem econômico' e na eficiência técnica. A alternativa B é errada pois Fayol focava na estrutura organizacional e nas funções administrativas. A alternativa D é errada pois Weber focava na racionalidade legal, impessoalidade e hierarquia rígida.",
+    "tags": ["teorias_da_administracao", "relacoes_humanas", "evolucao"]
+  },
+  {
+    "id": "CETESB-AP-008",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_publica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "No processo organizacional, a função de 'Direção' envolve a condução dos trabalhos para que os objetivos sejam alcançados. Um gestor que adota uma liderança focada no bem-estar da equipe, buscando boas relações interpessoais e ouvindo as opiniões dos subordinados antes de tomar decisões, está exercendo um estilo de liderança:",
+    "options": [
+      "Autocrática",
+      "Democrática",
+      "Liberal (Laissez-faire)",
+      "Coercitiva"
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. Na liderança democrática, o líder incentiva a participação da equipe nas decisões e busca o consenso, focando nas relações humanas. A alternativa A é errada pois o autocrático centraliza as decisões sem consulta. A alternativa C é errada pois o liberal delega as decisões para a equipe com mínima intervenção. A alternativa D é errada pois a coerção baseia-se em ameaças e punições.",
+    "tags": ["lideranca", "processo_organizacional", "direcao"]
+  },
+  {
+    "id": "CETESB-AP-009",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_publica",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Em relação aos tipos de decisão no processo decisório, aquelas que são rotineiras, repetitivas e para as quais a organização já possui procedimentos padrões definidos em manuais (como a solicitação de material de escritório) são classificadas como decisões:",
+    "options": [
+      "Não programadas",
+      "Estratégicas",
+      "Programadas",
+      "Inovadoras"
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. As decisões programadas (ou estruturadas) são aquelas tomadas com base em regras, rotinas e procedimentos já estabelecidos, sendo de baixa complexidade. A alternativa A é errada pois as não programadas são novas, complexas e sem solução pronta (ex: lançamento de um novo produto). A alternativa B é errada pois decisões estratégicas são de alto nível e não rotineiras. A alternativa D é errada pois não é uma classificação clássica do processo decisório.",
+    "tags": ["processo_decisorio", "tipos_de_decisao", "administracao"]
+  },
+  {
+    "id": "CETESB-AP-010",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "administracao_publica",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "A Gestão da Qualidade no serviço público busca a excelência no atendimento ao cidadão. Um dos modelos de excelência adotados no Brasil baseia-se em fundamentos como pensamento sistêmico, compromisso com as partes interessadas e aprendizado organizacional. Para garantir a melhoria contínua dos processos, esse modelo utiliza o ciclo:",
+    "options": [
+      "Ciclo PDCA (Plan, Do, Check, Act)",
+      "Ciclo de Vida do Projeto",
+      "Ciclo de Taylor",
+      "Ciclo Burocrático"
+    ],
+    "correctIndex": 0,
+    "explanation": "A alternativa A está correta. O Ciclo PDCA (Planejar, Executar, Verificar e Agir) é a principal ferramenta da Gestão da Qualidade para a melhoria contínua de processos. A alternativa B é errada pois o ciclo de vida do projeto refere-se às fases de um projeto (iniciação, planejamento, execução, encerramento). A alternativa C é errada pois Taylor não criou um ciclo de qualidade, mas sim a administração científica. A alternativa D é errada pois não existe esse conceito na gestão da qualidade.",
+    "tags": ["gestao_da_qualidade", "pdca", "melhoria_continua"]
+  }
+]

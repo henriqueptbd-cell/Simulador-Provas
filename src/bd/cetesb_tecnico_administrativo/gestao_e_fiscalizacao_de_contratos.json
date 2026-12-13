@@ -1,0 +1,172 @@
+[
+  {
+    "id": "CETESB-GFC-001",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "gestao_e_fiscalizacao_de_contratos",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "De acordo com a Lei nº 13.303/2016 (Lei das Estatais), a duração dos contratos firmados por empresas públicas e sociedades de economia mista:",
+    "options": [
+      "Não poderá exceder a 12 meses, sendo vedada qualquer prorrogação.",
+      "Poderá ser de até 5 anos, admitindo-se excepcionalmente, mediante justificativa, a prorrogação por até 10 anos.",
+      "Será sempre de 24 meses, coincidindo com o ano fiscal da empresa.",
+      "Dependerá exclusivamente da vontade das partes, sem limite legal de prazo."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O Art. 71 da Lei 13.303/2016 estabelece que a duração dos contratos não excederá a 5 anos, contados da data de sua celebração, admitindo-se excepcionalmente a prorrogação por até 10 anos, desde que haja justificativa. A alternativa A é errada pois o prazo de 12 meses é a regra geral da Lei 8.666/93 (antiga lei de licitações), não da Lei das Estatais. A alternativa C é errada pois não há essa obrigatoriedade de coincidir com o ano fiscal. A alternativa D é errada pois existem limites legais.",
+    "tags": ["lei_das_estatais", "contratos", "prazo"]
+  },
+  {
+    "id": "CETESB-GFC-002",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "gestao_e_fiscalizacao_de_contratos",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "No que se refere à fiscalização dos contratos administrativos regidos pela Lei das Estatais (Art. 67), a responsabilidade pela designação de um preposto para representar a contratada e a responsabilidade de designar um fiscal do contrato são, respectivamente:",
+    "options": [
+      "Da contratada e da contratante.",
+      "Da contratante e da contratada.",
+      "Ambas da contratante.",
+      "Ambas da contratada."
+    ],
+    "correctIndex": 0,
+    "explanation": "A alternativa A está correta. O Art. 67 define que a empresa contratada deve designar um preposto para representá-la na execução do contrato, enquanto a empresa contratante deve designar um gestor ou fiscal do contrato para acompanhar e fiscalizar a execução. A alternativa B é errada pois inverte as responsabilidades. A alternativa C é errada pois a contratada também tem o dever de designar o preposto. A alternativa D é errada pois o fiscal é sempre da contratante.",
+    "tags": ["lei_das_estatais", "fiscalizacao", "preposto"]
+  },
+  {
+    "id": "CETESB-GFC-003",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "gestao_e_fiscalizacao_de_contratos",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Em caso de inexecução total ou parcial do contrato, a Lei das Estatais prevê sanções administrativas à contratada. A sanção que impede o licitante ou contratado de participar de licitações e impedir a contratação com a estatal por um prazo de até 3 anos é a:",
+    "options": [
+      "Advertência",
+      "Multa",
+      "Suspensão temporária",
+      "Declaração de inidoneidade"
+    ],
+    "correctIndex": 3,
+    "explanation": "A alternativa D está correta. A Declaração de Inidoneidade (Art. 83, IV) impede a participação em licitações e a contratação por prazo de até 3 anos. A alternativa A é errada pois a advertência é uma sanção mais branda, apenas uma notificação formal. A alternativa B é errada pois a multa é uma penalidade financeira. A alternativa C é errada pois a suspensão temporária (Art. 83, III) impede a participação apenas no âmbito da própria estatal que aplicou a sanção, por prazo não superior a 2 anos.",
+    "tags": ["lei_das_estatais", "sancoes", "inidoneidade"]
+  },
+  {
+    "id": "CETESB-GFC-004",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "gestao_e_fiscalizacao_de_contratos",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Sobre as alterações contratuais unilaterais promovidas pela Administração (Art. 81 da Lei 13.303/2016), é correto afirmar que os acréscimos ou supressões no objeto do contrato:",
+    "options": [
+      "Não podem ultrapassar, em regra, 25% do valor inicial atualizado do contrato.",
+      "Podem chegar a 50% do valor do contrato, independentemente do tipo de obra ou serviço.",
+      "São totalmente vedados, devendo a Administração rescindir o contrato e fazer nova licitação.",
+      "Podem chegar a 25% do valor do contrato, sendo vedada a supressão."
+    ],
+    "correctIndex": 0,
+    "explanation": "A alternativa A está correta. A regra geral (Art. 81, §1º) é que os acréscimos ou supressões não ultrapassem 25% do valor inicial atualizado do contrato. A alternativa B é errada pois os 50% são uma exceção aplicável apenas a reformas de edifício ou de equipamento. A alternativa C é errada pois a lei permite alterações unilaterais dentro dos limites legais. A alternativa D é errada pois os 25% valem tanto para acréscimo quanto para supressão, não sendo vedada a supressão.",
+    "tags": ["lei_das_estatais", "alteracao_contratual", "limites"]
+  },
+  {
+    "id": "CETESB-GFC-005",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "gestao_e_fiscalizacao_de_contratos",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "A Lei das Estatais (Art. 28) estabelece as modalidades de licitação que podem ser adotadas pelas empresas públicas e sociedades de economia mista. São modalidades previstas nessa lei:",
+    "options": [
+      "Concorrência, Tomada de Preços e Convite.",
+      "Concorrência, Leilão e Pregão.",
+      "Pregão, Concurso e Convite.",
+      "Tomada de Preços, Leilão e Dispensa."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O Art. 28 da Lei 13.303/2016 restringe as modalidades licitatórias a três: Concorrência, Leilão e Pregão. A alternativa A é errada pois Tomada de Preços e Convite são modalidades da antiga Lei 8.666/93, não previstas na Lei das Estatais. A alternativa C é errada pois Concurso não é modalidade da Lei das Estatais. A alternativa D é errada pois Tomada de Preços não existe na Lei das Estatais, e Dispensa não é modalidade, mas sim hipótese de contratação direta.",
+    "tags": ["lei_das_estatais", "modalidades", "licitacao"]
+  },
+  {
+    "id": "CETESB-GFC-006",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "gestao_e_fiscalizacao_de_contratos",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "Diferentemente da antiga Lei de Licitações, a Lei das Estatais exige que o edital preveja a alocação de riscos entre a contratante e a contratada. Esse instrumento, que define a responsabilidade de cada parte por eventos imprevisíveis ou previsíveis de consequências incalculáveis, é conhecido como:",
+    "options": [
+      "Termo de Referência",
+      "Projeto Básico",
+      "Matriz de Riscos",
+      "Garantia Contratual"
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. A Matriz de Riscos (Art. 42, X e Art. 69) é um documento que deve constar do edital e do contrato, definindo claramente a divisão de responsabilidades por riscos entre as partes. A alternativa A é errada pois o Termo de Referência descreve o objeto da licitação. A alternativa B é errada pois o Projeto Básico é o conjunto de elementos técnicos para execução da obra/serviço. A alternativa D é errada pois a Garantia Contratual é o valor depositado para assegurar a execução.",
+    "tags": ["lei_das_estatais", "matriz_de_riscos", "contratos"]
+  },
+  {
+    "id": "CETESB-GFC-007",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "gestao_e_fiscalizacao_de_contratos",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "A Lei das Estatais prevê que a empresa contratante pode exigir do contratado, como condição de assinatura do contrato, uma garantia para assegurar o cumprimento das obrigações. O limite máximo dessa garantia, salvo justificativa expressa, é de:",
+    "options": [
+      "5% do valor do contrato.",
+      "10% do valor do contrato.",
+      "20% do valor do contrato.",
+      "30% do valor do contrato."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. O Art. 68 da Lei 13.303/2016 permite que o edital exija garantia de até 10% do valor do contrato (podendo chegar a 30% se houver justificativa técnica e for para obras/serviços de grande vulto). Como a questão não menciona a exceção, a regra geral é 10%. A alternativa A é errada pois 5% é o limite da Lei 8.666/93. A alternativa C é errada pois 20% não é o limite geral. A alternativa D é errada pois 30% é a exceção para grandes obras, não a regra geral.",
+    "tags": ["lei_das_estatais", "garantia", "contratos"]
+  },
+  {
+    "id": "CETESB-GFC-008",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "gestao_e_fiscalizacao_de_contratos",
+    "difficulty": "medium",
+    "style": "concurso_fcc",
+    "statement": "Sobre a extinção do contrato administrativo na Lei das Estatais (Art. 79), assinale a alternativa que apresenta uma hipótese de rescisão unilateral por parte da Administração:",
+    "options": [
+      "O descumprimento parcial das obrigações contratuais pela contratada, desde que não haja prejuízo.",
+      "A alteração unilateral do projeto que não acarrete prejuízo à contratada.",
+      "A prática de atos ilícitos ou a inexecução total ou parcial do contrato pela contratada.",
+      "O interesse público em aumentar a área construída, mesmo sem previsão em edital."
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. O Art. 79, inciso I, permite a rescisão unilateral pela Administração no caso de descumprimento de cláusulas contratuais, inexecução total ou parcial, ou prática de atos ilícitos. A alternativa A é errada pois o descumprimento, mesmo parcial, desde que comprovado, é motivo de rescisão. A alternativa B é errada pois a alteração unilateral de projeto não gera rescisão, mas sim um aditivo contratual. A alternativa D é errada pois o interesse público pode justificar a rescisão, mas depende de análise (não é uma hipótese automática de rescisão unilateral sem prejuízo).",
+    "tags": ["lei_das_estatais", "extincao", "rescisao"]
+  },
+  {
+    "id": "CETESB-GFC-009",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "gestao_e_fiscalizacao_de_contratos",
+    "difficulty": "easy",
+    "style": "concurso_fcc",
+    "statement": "A Lei das Estatais veda a participação em licitações de empresas que tenham sido declaradas inidôneas. O prazo de duração da sanção de declaração de inidoneidade é de até:",
+    "options": [
+      "1 ano",
+      "2 anos",
+      "3 anos",
+      "5 anos"
+    ],
+    "correctIndex": 2,
+    "explanation": "A alternativa C está correta. Conforme o Art. 83, IV, a declaração de inidoneidade impede a participação em licitações e a contratação com a estatal por até 3 anos. A alternativa A é errada pois é um prazo muito curto. A alternativa B é errada pois 2 anos é o prazo da suspensão temporária. A alternativa D é errada pois 5 anos é o prazo máximo de duração dos contratos.",
+    "tags": ["lei_das_estatais", "sancoes", "inidoneidade"]
+  },
+  {
+    "id": "CETESB-GFC-010",
+    "subject": "cetesb_tecnico_administrativo",
+    "topic": "gestao_e_fiscalizacao_de_contratos",
+    "difficulty": "hard",
+    "style": "concurso_fcc",
+    "statement": "No âmbito da Lei das Estatais, a contratação direta pode ocorrer por dispensa ou inexigibilidade de licitação. A inexigibilidade (Art. 30) ocorre quando:",
+    "options": [
+      "A União ou as estatais precisam comprar materiais de uso comum com preços de mercado.",
+      "Há inviabilidade de competição, como na contratação de um artista consagrado ou de um fornecedor exclusivo.",
+      "A empresa precisa contratar serviços de publicidade para uma campanha institucional.",
+      "O valor do contrato é inferior ao limite previsto para a modalidade convite."
+    ],
+    "correctIndex": 1,
+    "explanation": "A alternativa B está correta. A inexigibilidade ocorre quando há inviabilidade de competição (Art. 30), seja porque o fornecedor é exclusivo, seja porque o profissional/artista é consagrado, seja por outros motivos que tornam a licitação impossível. A alternativa A é errada pois compras comuns exigem licitação (ou dispensa, se o valor for baixo). A alternativa C é errada pois serviços de publicidade seguem regras específicas e geralmente exigem licitação (concorrência ou pregão). A alternativa D é errada pois o critério de valor é uma hipótese de **dispensa** (Art. 29), não de inexigibilidade.",
+    "tags": ["lei_das_estatais", "inexigibilidade", "dispensa"]
+  }
+]
