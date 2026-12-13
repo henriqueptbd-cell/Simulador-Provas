@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "matematica_basica",
+    "discipline_label": "Matemática Básica",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAT-POR-001",
+      "subject": "matematica_basica",
+      "topic": "porcentagem",
+      "difficulty": "easy",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Uma loja de eletrodomésticos está realizando uma grande promoção de final de ano para liquidar seus estoques. Durante a promoção, todos os produtos estão com descontos que variam de 10% a 30%, dependendo do item. João, um cliente, encontrou uma televisão que custa R$ 500,00 e verificou que ela está com um desconto de 20%. Para decidir se a compra compensa, ele precisa calcular o valor final que pagará pela televisão após a aplicação do desconto.\n\nSobre o conceito de cálculo de desconto percentual, assinale a alternativa que apresenta o valor final da televisão com o desconto de 20%:",
+      "options": [
+        "R$ 420,00",
+        "R$ 480,00",
+        "R$ 450,00",
+        "R$ 400,00"
+      ],
+      "correctIndex": 3,
+      "explanation": "A alternativa D está correta. O desconto é de 20% de R$ 500,00, ou seja, 0,20 * 500 = R$ 100,00. O valor final é 500 - 100 = R$ 400,00. A alternativa A é errada pois corresponde a um desconto de 16%. A alternativa B é errada pois corresponde a um desconto de 4%. A alternativa C é errada pois corresponde a um desconto de 10%.",
+      "tags": [
+        "porcentagem",
+        "desconto",
+        "calculo"
+      ]
+    },
+    {
+      "id": "MAT-POR-002",
+      "subject": "matematica_basica",
+      "topic": "porcentagem",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "O preço de um determinado insumo agrícola sofreu um aumento de 20% no mês de janeiro. Em fevereiro, devido a uma promoção do fabricante, o preço sofreu um desconto de 10% sobre o novo valor. Se o preço original do insumo em dezembro era de R$ 100,00, qual é o valor final do insumo após essas duas variações?",
+      "options": [
+        "R$ 108,00",
+        "R$ 110,00",
+        "R$ 120,00",
+        "R$ 98,00"
+      ],
+      "correctIndex": 0,
+      "explanation": "A alternativa A está correta. O aumento de 20% sobre 100 resulta em 100 * 1,20 = R$ 120,00. Em seguida, o desconto de 10% sobre 120 é 120 * 0,10 = R$ 12,00. O valor final é 120 - 12 = R$ 108,00. A alternativa B é errada pois apenas soma 20% e subtrai 10% diretamente. A alternativa C é errada pois para no aumento de 20%. A alternativa D é errada pois aplica o desconto antes do aumento de forma equivocada.",
+      "tags": [
+        "porcentagem",
+        "aumento_e_desconto",
+        "calculo"
+      ]
+    },
+    {
+      "id": "MAT-POR-003",
+      "subject": "matematica_basica",
+      "topic": "porcentagem",
+      "difficulty": "easy",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Para calcular a margem de lucro de um produto, um comerciante comprou um item por R$ 80,00 e o revendeu por R$ 100,00. Qual foi a porcentagem de lucro obtida sobre o preço de custo?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. O lucro em reais é 100 - 80 = R$ 20,00. A porcentagem de lucro sobre o custo é (20 / 80) * 100 = 25%. A alternativa A é errada pois (20/100) resultaria em 20%, mas a base é o custo. A alternativa B é errada pois confunde a margem sobre o preço de venda com a margem sobre o custo. A alternativa D é errada pois o cálculo está incorreto.",
+      "tags": [
+        "porcentagem",
+        "lucro",
+        "margem"
+      ]
+    }
+  ]
+}

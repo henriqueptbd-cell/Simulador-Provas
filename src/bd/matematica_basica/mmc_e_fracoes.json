@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "matematica_basica",
+    "discipline_label": "Matemática Básica",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAT-MMC-001",
+      "subject": "matematica_basica",
+      "topic": "mmc_e_fracoes",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Reduzir frações a um denominador comum é um processo fundamental para realizar operações como adição ou subtração de frações. Para isso, é necessário encontrar o mínimo múltiplo comum (MMC) dos denominadores e ajustar o numerador de acordo com a multiplicação necessária. O objetivo é transformar frações heterogêneas em frações homogêneas, ou seja, com o mesmo denominador, facilitando a resolução de operações.\n\nDado este contexto, assinale a alternativa que representa corretamente as frações 5/2, 7/3, 9/4 com denominadores comuns.",
+      "options": [
+        "30/12, 28/12, 27/12",
+        "30/24, 28/24, 27/24",
+        "90/6, 84/6, 81/6",
+        "90/12, 84/12, 81/12"
+      ],
+      "correctIndex": 0,
+      "explanation": "A alternativa A está correta. O MMC de 2, 3 e 4 é 12. Ajustando: 5/2 = 30/12 (multiplicando por 6); 7/3 = 28/12 (multiplicando por 4); 9/4 = 27/12 (multiplicando por 3). A alternativa B é errada pois o denominador 24 não é o mínimo. A alternativa C é errada pois o denominador 6 não é múltiplo de 4. A alternativa D é errada pois os numeradores foram multiplicados incorretamente.",
+      "tags": [
+        "fracoes",
+        "denominador_comum",
+        "mmc"
+      ]
+    },
+    {
+      "id": "MAT-MMC-002",
+      "subject": "matematica_basica",
+      "topic": "mmc_e_fracoes",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Um arquiteto está calculando a soma de duas medidas fracionárias de materiais: 2/3 de um metro de fio e 1/4 de um metro de tubo. Para somar essas quantidades, ele precisa primeiro reduzi-las ao mesmo denominador. Qual é a soma correta dessas duas frações?",
+      "options": [
+        "3/7",
+        "11/12",
+        "8/12",
+        "5/7"
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. O MMC de 3 e 4 é 12. Convertendo: 2/3 = 8/12 e 1/4 = 3/12. Somando: 8/12 + 3/12 = 11/12. A alternativa A é errada pois soma os numeradores e denominadores diretamente. A alternativa C é errada pois considera apenas a conversão da primeira fração e esquece de somar a segunda. A alternativa D é errada pois aplica regra incorreta de soma de frações.",
+      "tags": [
+        "fracoes",
+        "soma_de_fracoes",
+        "mmc"
+      ]
+    },
+    {
+      "id": "MAT-MMC-003",
+      "subject": "matematica_basica",
+      "topic": "mmc_e_fracoes",
+      "difficulty": "hard",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Para determinar o momento exato em que três máquinas de uma linha de montagem precisarão de manutenção simultânea, o supervisor sabe que a máquina A precisa de manutenção a cada 4 dias, a máquina B a cada 6 dias e a máquina C a cada 10 dias. Se todas passaram por manutenção hoje, daqui a quantos dias elas precisarão de manutenção no mesmo dia novamente?",
+      "options": [
+        "20 dias",
+        "30 dias",
+        "60 dias",
+        "120 dias"
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. O problema pede o MMC de 4, 6 e 10. Decompondo: 4 = 2^2, 6 = 2*3, 10 = 2*5. O MMC é 2^2 * 3 * 5 = 4 * 3 * 5 = 60. A alternativa A é errada pois é o MMC apenas de 4 e 10. A alternativa B é errada pois é o MMC de 6 e 10. A alternativa D é errada pois excede o mínimo necessário.",
+      "tags": [
+        "mmc",
+        "problema_contextualizado",
+        "manutencao"
+      ]
+    }
+  ]
+}

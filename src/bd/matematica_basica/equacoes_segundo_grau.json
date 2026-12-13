@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "matematica_basica",
+    "discipline_label": "Matemática Básica",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAT-EQP-001",
+      "subject": "matematica_basica",
+      "topic": "equacoes_segundo_grau",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Quando trabalhamos com equações do segundo grau, as relações de soma e produto das raízes são ferramentas úteis para encontrar as soluções de forma rápida e prática. Em uma equação da forma ax^2 + bx + c = 0, a soma das raízes é dada por -b/a, e o produto das raízes é dado por c/a, onde a, b e c são os coeficientes da equação. Essas relações permitem resolver algumas equações sem recorrer à fórmula de Bhaskara.\n\nConsidere a equação do segundo grau 2x^2 - 8x + 6 = 0. Com base nas relações de soma e produto das raízes, identifique as raízes dessa equação:",
+      "options": [
+        "As raízes são -1 e 3.",
+        "As raízes são 2 e 4.",
+        "As raízes são -3 e 1.",
+        "As raízes são 1 e 3."
+      ],
+      "correctIndex": 3,
+      "explanation": "A alternativa D está correta. Na equação 2x^2 - 8x + 6 = 0, a=2, b=-8, c=6. A soma das raízes é -(-8)/2 = 4. O produto é 6/2 = 3. Os números que somam 4 e multiplicam 3 são 1 e 3. A alternativa A é errada pois a soma é -2. A alternativa B é errada pois o produto é 8. A alternativa C é errada pois a soma é -2.",
+      "tags": [
+        "equacao_segundo_grau",
+        "soma_e_produto",
+        "raizes"
+      ]
+    },
+    {
+      "id": "MAT-EQP-002",
+      "subject": "matematica_basica",
+      "topic": "equacoes_segundo_grau",
+      "difficulty": "hard",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Um engenheiro está analisando a planta de uma ponte e precisa descobrir as dimensões de um terreno retangular cuja área é de 24 m². Ele sabe que o comprimento é 2 metros maior que a largura. Escrevendo a equação do segundo grau que representa essa situação (x^2 + 2x - 24 = 0), quais são as dimensões (largura e comprimento) do terreno?",
+      "options": [
+        "Largura = 4 m, Comprimento = 6 m",
+        "Largura = 3 m, Comprimento = 8 m",
+        "Largura = 2 m, Comprimento = 12 m",
+        "Largura = 1 m, Comprimento = 24 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "A alternativa A está correta. A equação é x^2 + 2x - 24 = 0. Pela soma e produto: Soma = -2, Produto = -24. As raízes são 4 e -6. Como a medida não pode ser negativa, a largura é 4 m. O comprimento é 4 + 2 = 6 m. A alternativa B é errada pois a área seria 3 * 8 = 24, mas a diferença seria 5, não 2. A alternativa C é errada pois a diferença é 10. A alternativa D é errada pois a diferença é 23.",
+      "tags": [
+        "equacao_segundo_grau",
+        "problema_contextualizado",
+        "raizes"
+      ]
+    },
+    {
+      "id": "MAT-EQP-003",
+      "subject": "matematica_basica",
+      "topic": "equacoes_segundo_grau",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "A equação de demanda de um produto é dada por x^2 - 5x + 6 = 0, onde x representa o preço unitário em reais. Para saber em quais preços a demanda se iguala a zero, o gestor precisa encontrar as raízes da equação. Utilizando a fórmula de Bhaskara ou as relações de soma e produto, quais são os valores de x?",
+      "options": [
+        "x = -2 e x = -3",
+        "x = 2 e x = 3",
+        "x = 1 e x = 6",
+        "x = -1 e x = 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. Pela soma e produto: Soma = -(-5)/1 = 5. Produto = 6/1 = 6. Os números que somam 5 e multiplicam 6 são 2 e 3. A alternativa A é errada pois a soma seria -5. A alternativa C é errada pois a soma é 7. A alternativa D é errada pois a soma é 5, mas o produto é -6.",
+      "tags": [
+        "equacao_segundo_grau",
+        "bhaskara",
+        "raizes"
+      ]
+    }
+  ]
+}

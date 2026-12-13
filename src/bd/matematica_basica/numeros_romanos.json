@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "matematica_basica",
+    "discipline_label": "Matemática Básica",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAT-ROM-001",
+      "subject": "matematica_basica",
+      "topic": "numeros_romanos",
+      "difficulty": "easy",
+      "style": "univesp_processos_gerenciais",
+      "statement": "O sistema de numeração romano é um sistema numérico que foi amplamente utilizado no Império Romano e é ainda usado em contextos modernos para designar séculos, capítulos de livros e eventos importantes. Nesse sistema, alguns símbolos principais são utilizados para representar números. Por exemplo, o símbolo [preencher 1] representa o número 5, enquanto o símbolo [preencher 2] representa o número 50. Quando um símbolo de menor valor é colocado antes de um símbolo de maior valor, como em [preencher 3], o valor do símbolo menor é subtraído do valor do símbolo maior.\n\nOs termos [preencher 1], [preencher 2] e [preencher 3] são corretamente substituídos por:",
+      "options": [
+        "1 - I; 2 - L; 3 - VI.",
+        "1 - L; 2 - V; 3 - IV.",
+        "1 - V; 2 - L; 3 - IV.",
+        "1 - V; 2 - C; 3 - IX."
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. O símbolo para 5 é V (preencher 1). O símbolo para 50 é L (preencher 2). Um exemplo clássico de subtração é IV, onde I (1) antes de V (5) resulta em 4 (preencher 3). A alternativa A é errada pois I representa 1 e VI é uma soma. A alternativa B é errada pois L representa 50 e V representa 5. A alternativa D é errada pois C representa 100, não 50.",
+      "tags": [
+        "numeros_romanos",
+        "simbolos",
+        "subtracao"
+      ]
+    },
+    {
+      "id": "MAT-ROM-002",
+      "subject": "matematica_basica",
+      "topic": "numeros_romanos",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Em um documento histórico da empresa, a diretoria encontrou o ano de fundação escrito como MCMXCVIII. Para digitalizar o arquivo corretamente, o setor de TI precisa converter esse número romano para o sistema de numeração decimal (arábico). Qual é o valor correspondente?",
+      "options": [
+        "1988",
+        "1998",
+        "2008",
+        "1898"
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. M = 1000, CM = 900, XC = 90, VIII = 8. Somando: 1000 + 900 + 90 + 8 = 1998. A alternativa A é errada pois LXXXXVIII não é a representação correta para 88 neste contexto. A alternativa C é errada pois MM seria 2000. A alternativa D é errada pois calcula incorretamente os séculos.",
+      "tags": [
+        "numeros_romanos",
+        "conversao",
+        "decimal"
+      ]
+    },
+    {
+      "id": "MAT-ROM-003",
+      "subject": "matematica_basica",
+      "topic": "numeros_romanos",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "As regras do sistema de numeração romano determinam que certos símbolos não podem ser repetidos mais de três vezes seguidas. Além disso, a posição dos símbolos altera o valor final (adição ou subtração). Qual das alternativas abaixo representa um número escrito de forma INCORRETA de acordo com as regras do sistema romano?",
+      "options": [
+        "XIX (19)",
+        "XL (40)",
+        "IIII (4)",
+        "CD (400)"
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. O número 4 deve ser escrito como IV, pois o símbolo I não pode ser repetido quatro vezes seguidas. A alternativa A é considerada errada como resposta porque XIX (10 + 9) está correta. A alternativa B é errada como resposta porque XL (40) está correta. A alternativa D é errada como resposta porque CD (400) está correta.",
+      "tags": [
+        "numeros_romanos",
+        "regras",
+        "validacao"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "matematica_basica",
+    "discipline_label": "Matemática Básica",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAT-POT-001",
+      "subject": "matematica_basica",
+      "topic": "propriedades_da_potenciacao",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "As propriedades da potenciação incluem regras fundamentais que facilitam operações com potências de mesma base ou de expoentes iguais. Entre elas estão as propriedades de multiplicação e divisão de potências com a mesma base, a potência de um produto, a potência de um quociente e a potência de uma potência. Essas regras simplificam o cálculo e a manipulação de expressões exponenciais, além de serem essenciais em diversas áreas da matemática.\n\nCom relação a este contexto e ao conteúdo estudado sobre as propriedades da potenciação, analise as asserções a seguir e a relação proposta entre elas:\n\nI. A multiplicação de potências com a mesma base resulta em uma potência com a base mantida e expoente igual à soma dos expoentes das potências originais.\n\nPORQUE\n\nII. Na potenciação, quando multiplicamos duas potências com bases diferentes e expoentes iguais, somamos os valores das bases para obter o resultado final.\n\nA respeito dessas asserções, assinale a alternativa correta:",
+      "options": [
+        "As asserções I e II são falsas.",
+        "As asserções I e II são proposições verdadeiras, e a II é uma justificativa da I.",
+        "A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.",
+        "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa da I."
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. A asserção I é verdadeira, pois na multiplicação de potências de mesma base, conserva-se a base e somam-se os expoentes (a^x * a^y = a^(x+y)). A asserção II é falsa porque, ao multiplicar potências com bases diferentes e expoentes iguais, não se somam as bases; a regra aplicável seria a potência de um produto (a^x * b^x = (a*b)^x). A alternativa A é errada pois a I é verdadeira. A alternativa B é errada pois a II é falsa. A alternativa D é errada pois a II é falsa.",
+      "tags": [
+        "potenciacao",
+        "propriedades",
+        "expoentes"
+      ]
+    },
+    {
+      "id": "MAT-POT-002",
+      "subject": "matematica_basica",
+      "topic": "propriedades_da_potenciacao",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Um analista de sistemas está trabalhando com algoritmos de criptografia que utilizam propriedades matemáticas de potenciação. Ele precisa simplificar a expressão (x^5 * x^3) / x^2 para otimizar o processamento. Aplicando corretamente as propriedades de potências de mesma base, qual é o resultado simplificado da expressão?",
+      "options": [
+        "x^6",
+        "x^10",
+        "x^4",
+        "x^8"
+      ],
+      "correctIndex": 0,
+      "explanation": "A alternativa A está correta. Primeiro, na multiplicação x^5 * x^3, somamos os expoentes: 5 + 3 = 8, resultando em x^8. Em seguida, na divisão de x^8 por x^2, subtraímos os expoentes: 8 - 2 = 6, resultando em x^6. A alternativa B é errada pois multiplica os expoentes de forma incorreta. A alternativa C é errada pois subtrai os expoentes antes de somar. A alternativa D é errada pois esquece de realizar a divisão final.",
+      "tags": [
+        "potenciacao",
+        "simplificacao",
+        "mesma_base"
+      ]
+    },
+    {
+      "id": "MAT-POT-003",
+      "subject": "matematica_basica",
+      "topic": "propriedades_da_potenciacao",
+      "difficulty": "easy",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Na matemática financeira, o cálculo de juros compostos é frequentemente representado por potências. Considere a expressão (2^3)^2, que representa o montante de um investimento em um determinado período. Qual é o valor final desta expressão?",
+      "options": [
+        "32",
+        "64",
+        "16",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. Pela propriedade de potência de uma potência, multiplicamos os expoentes: (2^3)^2 = 2^(3*2) = 2^6. Calculando 2^6, temos 2 * 2 * 2 * 2 * 2 * 2 = 64. A alternativa A é errada pois corresponde a 2^5. A alternativa C é errada pois corresponde a 2^4. A alternativa D é errada pois multiplicou a base pelo expoente (2 * 3 * 2 = 12).",
+      "tags": [
+        "potenciacao",
+        "potencia_de_potencia",
+        "calculo"
+      ]
+    }
+  ]
+}

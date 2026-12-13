@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "matematica_basica",
+    "discipline_label": "Matemática Básica",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAT-FRA-001",
+      "subject": "matematica_basica",
+      "topic": "fracoes",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Em um concurso de fotografia, os juízes recebem a tarefa de avaliar uma série de imagens que representam diferentes perspectivas da natureza. Cada juiz tem um critério particular de avaliação, porém, para fins de premiação, é necessário que todas as notas sejam padronizadas. Da mesma forma que padronizamos frações para compará-las, os organizadores do concurso decidem que cada foto deve receber uma nota com base em uma escala comum, para assegurar uma avaliação justa. Considere que as notas originais dadas às fotos por cada juiz foram 3/4, 5/6 e 7/8. As notas devem ser então ajustadas para que se consiga realizar a comparação direta.\n\nQual dos seguintes conjuntos de notas representa corretamente a padronização dessas frações para um denominador comum?",
+      "options": [
+        "12/16, 15/16 e 21/16",
+        "9/12, 10/12 e 14/12",
+        "18/24, 20/24 e 21/24",
+        "9/12, 15/12 e 21/12"
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. O MMC entre 4, 6 e 8 é 24. Ajustando as frações: 3/4 (multiplicando por 6) = 18/24; 5/6 (multiplicando por 4) = 20/24; 7/8 (multiplicando por 3) = 21/24. A alternativa A é errada pois 5/6 não equivale a 15/16. A alternativa B é errada pois o denominador 12 não é comum a 8. A alternativa D é errada pois 5/6 não equivale a 15/12.",
+      "tags": [
+        "fracoes",
+        "denominador_comum",
+        "mmc"
+      ]
+    },
+    {
+      "id": "MAT-FRA-002",
+      "subject": "matematica_basica",
+      "topic": "fracoes",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Em uma empresa de logística, a equipe A consegue entregar 2/5 de um lote de encomendas em um dia, enquanto a equipe B consegue entregar 1/3 do mesmo lote. Para saber qual equipe teve o melhor desempenho no dia, o gerente precisou comparar essas duas frações. Qual é a relação correta entre as frações 2/5 e 1/3?",
+      "options": [
+        "2/5 é menor que 1/3",
+        "2/5 é igual a 1/3",
+        "2/5 é maior que 1/3",
+        "Não é possível comparar"
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. Para comparar, igualamos os denominadores (MMC de 5 e 3 é 15): 2/5 = 6/15 e 1/3 = 5/15. Como 6/15 > 5/15, então 2/5 > 1/3. A alternativa A é errada pois 6/15 é maior que 5/15. A alternativa B é errada pois as frações representam valores diferentes. A alternativa D é errada pois frações podem ser comparadas através da redução a um denominador comum.",
+      "tags": [
+        "fracoes",
+        "comparacao",
+        "denominador_comum"
+      ]
+    },
+    {
+      "id": "MAT-FRA-003",
+      "subject": "matematica_basica",
+      "topic": "fracoes",
+      "difficulty": "easy",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Reduzir frações a um denominador comum é um processo fundamental para realizar operações como adição ou subtração. Para isso, é necessário encontrar o mínimo múltiplo comum (MMC) dos denominadores. Considere as frações 1/2, 1/4 e 1/5. Qual é o MMC dos denominadores dessas frações?",
+      "options": [
+        "10",
+        "20",
+        "40",
+        "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. O MMC de 2, 4 e 5 é 20, pois 20 é o menor número positivo que é múltiplo de todos eles simultaneamente. A alternativa A é errada pois 10 não é múltiplo de 4. A alternativa C é errada pois, apesar de 40 ser múltiplo comum, não é o mínimo. A alternativa D é errada pois 15 não é múltiplo de 2 nem de 4.",
+      "tags": [
+        "fracoes",
+        "mmc",
+        "denominador"
+      ]
+    }
+  ]
+}

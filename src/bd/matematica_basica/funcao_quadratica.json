@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "matematica_basica",
+    "discipline_label": "Matemática Básica",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAT-FUN-001",
+      "subject": "matematica_basica",
+      "topic": "funcao_quadratica",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Uma função quadrática pode ser representada pela fórmula f(x) = ax^2 + bx + c, onde a, b e c são coeficientes reais. O gráfico dessa função forma uma curva característica, que possui uma concavidade específica. A direção dessa concavidade depende diretamente do valor do coeficiente a.\n\nConsiderando a função f(x), assinale a alternativa que corretamente descreve a relação entre o coeficiente a e a concavidade da curva:",
+      "options": [
+        "Se a > 0, a concavidade é para cima.",
+        "Se a > 0, a concavidade é para baixo.",
+        "Se a < 0, a concavidade é para cima.",
+        "Se a = 0, a concavidade é para baixo."
+      ],
+      "correctIndex": 0,
+      "explanation": "A alternativa A está correta. Quando o coeficiente 'a' é positivo (a > 0), a parábola tem concavidade voltada para cima. A alternativa B é errada pois a concavidade para baixo ocorre quando a < 0. A alternativa C é errada pois se a < 0, a concavidade é para baixo. A alternativa D é errada pois se a = 0, a função não é mais quadrática, mas sim linear.",
+      "tags": [
+        "funcao_quadratica",
+        "concavidade",
+        "coeficiente"
+      ]
+    },
+    {
+      "id": "MAT-FUN-002",
+      "subject": "matematica_basica",
+      "topic": "funcao_quadratica",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Uma empresa de engenharia está projetando a trajetória de um projétil, que é descrita pela função quadrática h(t) = -5t^2 + 20t, onde h é a altura em metros e t é o tempo em segundos. O ponto mais alto da trajetória (vértice da parábola) é fundamental para garantir a segurança do projeto. Qual é o tempo (t) em que o projétil atinge a altura máxima?",
+      "options": [
+        "t = 1 segundo",
+        "t = 2 segundos",
+        "t = 4 segundos",
+        "t = 20 segundos"
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. O tempo para atingir a altura máxima é dado pelo X do vértice: t = -b / (2a). Aqui, a = -5 e b = 20. Logo, t = -20 / (2 * -5) = -20 / -10 = 2 segundos. A alternativa A é errada pois o cálculo incorreto da fórmula leva a 1. A alternativa C é errada pois confunde com a raiz da equação (h=0). A alternativa D é errada pois usa o valor de b diretamente sem aplicar a fórmula.",
+      "tags": [
+        "funcao_quadratica",
+        "vertice",
+        "aplicacao"
+      ]
+    },
+    {
+      "id": "MAT-FUN-003",
+      "subject": "matematica_basica",
+      "topic": "funcao_quadratica",
+      "difficulty": "easy",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Considere a função quadrática f(x) = x^2 - 6x + 8. Em uma análise de custos de produção, as raízes dessa função representam os pontos de equilíbrio onde o custo é zero. Quais são as raízes dessa função?",
+      "options": [
+        "x = 1 e x = 5",
+        "x = -2 e x = -4",
+        "x = 2 e x = 4",
+        "x = 3 e x = 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. Aplicando a fórmula de Bhaskara ou soma e produto: Soma = -b/a = 6; Produto = c/a = 8. Os números que somam 6 e multiplicam 8 são 2 e 4. A alternativa A é errada pois a soma é 6, mas o produto é 5. A alternativa B é errada pois os sinais estão invertidos. A alternativa D é errada pois representa apenas o X do vértice, não as raízes.",
+      "tags": [
+        "funcao_quadratica",
+        "raizes",
+        "bhaskara"
+      ]
+    }
+  ]
+}

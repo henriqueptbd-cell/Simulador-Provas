@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "discipline": "matematica_basica",
+    "discipline_label": "Matemática Básica",
+    "semester": 1,
+    "exam": "exame",
+    "exam_label": "Exame",
+    "courses": [
+      "Processos Gerenciais"
+    ]
+  },
+  "questions": [
+    {
+      "id": "MAT-REG-001",
+      "subject": "matematica_basica",
+      "topic": "regra_de_tres",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "A regra de três simples é uma técnica para resolver problemas de proporção direta ou inversa. Ela é essencial para situações com três valores conhecidos e um quarto valor desconhecido. Identificar corretamente a relação entre as grandezas envolvidas é crucial para estruturar o cálculo e obter o resultado.\n\nUma construtora usa 18 litros de tinta para pintar 72 metros quadrados de parede. Planejando um novo projeto, ela precisa pintar 480 metros quadrados em cinco prédios diferentes. Além disso, deseja comprar 15% a mais de tinta para eventuais perdas e retoques.\n\nCom base nos conceitos estudados, aplique a regra de três simples e assinale a alternativa que apresenta corretamente quantos litros de tinta, no total, a construtora deve comprar para este projeto:",
+      "options": [
+        "120 litros.",
+        "102 litros.",
+        "138 litros.",
+        "132 litros."
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. Primeiro, calcula-se a proporção: 18 litros / 72 m² = 0,25 litros/m². Para 480 m², são necessários 480 * 0,25 = 120 litros. Adicionando 15% de margem: 120 * 1,15 = 138 litros. A alternativa A é errada pois ignora os 15% extras. A alternativa B é errada pois subtrai os 15%. A alternativa D é errada pois calcula 10% de margem.",
+      "tags": [
+        "regra_de_tres",
+        "proporcao_direta",
+        "porcentagem"
+      ]
+    },
+    {
+      "id": "MAT-REG-002",
+      "subject": "matematica_basica",
+      "topic": "regra_de_tres",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Em uma fábrica, 5 máquinas produzem 800 peças em 4 horas de trabalho. O gerente de produção quer saber quantas peças 8 máquinas produzirão se trabalharem por 6 horas nas mesmas condições. Aplicando a regra de três composta, qual será a quantidade de peças produzidas?",
+      "options": [
+        "1600 peças",
+        "1920 peças",
+        "1200 peças",
+        "2400 peças"
+      ],
+      "correctIndex": 1,
+      "explanation": "A alternativa B está correta. A produção é diretamente proporcional ao número de máquinas e ao tempo. Logo: (5 máquinas / 8 máquinas) * (4 horas / 6 horas) = 800 / x. Resolvendo: 20/48 = 800/x -> 20x = 38400 -> x = 1920 peças. A alternativa A é errada pois dobra o valor base. A alternativa C é errada pois aumenta apenas 50%. A alternativa D é errada pois triplica o valor base.",
+      "tags": [
+        "regra_de_tres",
+        "regra_de_tres_composta",
+        "proporcao"
+      ]
+    },
+    {
+      "id": "MAT-REG-003",
+      "subject": "matematica_basica",
+      "topic": "regra_de_tres",
+      "difficulty": "medium",
+      "style": "univesp_processos_gerenciais",
+      "statement": "Uma equipe de 4 digitadores consegue transcrever um lote de documentos em 10 dias. Devido a um imprevisto, dois digitadores precisaram ser remanejados para outra tarefa. Para descobrir em quantos dias os digitadores restantes concluirão o mesmo lote, deve-se aplicar a regra de três simples. Considerando que o ritmo de trabalho se mantém, quantos dias serão necessários?",
+      "options": [
+        "5 dias",
+        "15 dias",
+        "20 dias",
+        "25 dias"
+      ],
+      "correctIndex": 2,
+      "explanation": "A alternativa C está correta. Trata-se de uma regra de três inversamente proporcional: se o número de trabalhadores diminui, o tempo aumenta. 4 digitadores -> 10 dias; 2 digitadores -> x dias. Invertendo: 2/4 = 10/x -> 2x = 40 -> x = 20 dias. A alternativa A é errada pois diminuiu o tempo de forma equivocada. A alternativa B é errada pois calculou a média. A alternativa D é errada pois aplicou uma proporção direta incorreta.",
+      "tags": [
+        "regra_de_tres",
+        "proporcao_inversa",
+        "trabalho"
+      ]
+    }
+  ]
+}
